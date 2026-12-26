@@ -8,6 +8,10 @@ const vacaywise: Project = {
   summary:
     "Describe your Phuket trip in plain words and VacayWise asks a couple of useful questions, then recommends one stay with its reasons, the catches and ideas for each day. It is free to use and needs no sign-up.",
   status: "Pilot test",
+  creatorNote: [
+    "VacayWise is really about exploring a true agent-to-agent marketplace for travel. Lots of interesting opportunities can be created through real-time agentic conversations between two agents, each representing a different side.",
+    "There’s also a much more comprehensive and meaningful feedback loop, to hotel providers as well as to customers themselves, on what is available, with proprietary information that can be gathered over time based on requests from users.",
+  ],
   now: "It’s in a pilot test with Phuket as the first destination. The site is open and free to try.",
   facts: [
     { label: "Status", value: "Pilot test · Phuket first" },
