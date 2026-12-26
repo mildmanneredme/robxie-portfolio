@@ -16,6 +16,9 @@ const hellosoi: Project = {
   summary:
     "A small studio offer: distinctive, affordable restaurant websites that greet guests in their own language. The site pairs Bangkok street imagery with a background film and a gallery of fully designed concept restaurants, each with its own layout and personality.",
   status: "Live",
+  creatorNote: [
+    "I started Hellosoi purely because I had one or two people who were interested in building a next-gen restaurant site with genuine AI chatbot capabilities on site.",
+  ],
   now: "The site and its concept restaurants are online. It isn’t taking orders yet.",
   facts: [
     { label: "Status", value: "Live · pre-launch" },

@@ -8,6 +8,9 @@ const santaLine: Project = {
   summary:
     "A parent books a time, tells Santa a little about their child, and stays close by while the phone rings. Santa answers live, knows the child’s name and their good news from the year, and listens to what they have to say. Bookings open each December.",
   status: "Live · seasonal",
+  creatorNote: [
+    "Santa Line was something I built for my son, purely because I wanted him to feel the magic of Christmas, but also to give parents an opportunity to supervise something safe and fun for their child.",
+  ],
   now: "Santa has hung up for this year. The site stays online and bookings open again on 1 December 2027.",
   facts: [
     { label: "Status", value: "Live · reopens 1 Dec 2027" },

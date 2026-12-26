@@ -8,6 +8,10 @@ const nightingale: Project = {
   summary:
     "A concept for affordable, on-demand consultations. An AI agent handles the intake conversation and prepares a clinical summary, and a credentialed doctor reviews, amends or rejects it before anything reaches the patient. Aimed at people who wait weeks for a GP, including rural Australia and Southeast Asia.",
   status: "Concept & early build",
+  creatorNote: [
+    "Nightingale was my first foray into developing specialized agents focused on a specific context and knowledge base, one that’s publicly available but highly usable for individuals.",
+    "Lots of interesting learnings, including how to identify and handle cutoffs and disruptions, and trying to generate true real-time conversations.",
+  ],
   now: "The interface and the clinical safety rules are designed, and an early version of the web app and its server exist. No real patients or doctors use it.",
   facts: [
     { label: "Status", value: "Concept · early build" },

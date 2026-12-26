@@ -8,6 +8,9 @@ const lumen: Project = {
   summary:
     "Adrian Marsh helped build Silicon Valley, then walked away to teach ethics. When his name surfaces in a conspiracy he knows nothing about, he is pulled into a covert network of specialists (Tallinn, Berlin, Geneva, Reykjavik, Davos, Washington) building a single weapon: total, irreversible transparency. Hunting them are a council of billionaires and a meticulous contract killer.",
   status: "Private reading room",
+  creatorNote: [
+    "Lumen is a project I’ve been working on for many years, but I never had the opportunity to really bring it to life until I was able to use AI to help with planning the story, generating the concepts, and then eventually implementing them.",
+  ],
   now: "The latest full draft is about 138,000 words. Invited readers can read or listen in a private reading room.",
   facts: [
     { label: "Access", value: "Reading room · access code required" },

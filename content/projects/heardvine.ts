@@ -8,6 +8,10 @@ const heardvine: Project = {
   summary:
     "A fully automated news site whose only sources are podcasts. Each day it listens to finance, travel, tech and AI shows, pulls out what’s newsworthy, and publishes a front page where every headline links to the exact moment it was said.",
   status: "Live",
+  creatorNote: [
+    "Heardvine was about trying to generate a dedicated news page from the flow of information that comes via podcasts.",
+    "So many people across the world now get most of their information from podcasts, and it’s quite easy to generate the themes that will be most relevant to the people listening, so they know when to dive deeper by listening in.",
+  ],
   now: "The site is online, with more than 50 past editions to read. The show list has grown to over 125 and there’s a new Travel section. New editions have been less regular since the daily run moved to a new scheduler in October.",
   facts: [
     { label: "Status", value: "Live" },
