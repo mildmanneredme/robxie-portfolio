@@ -21,6 +21,7 @@ const heardvine: Project = {
     alt: "Heardvine front page with a lead story and a wire of timestamped headlines",
     width: 1440,
     height: 900,
+    position: "left top",
   },
   features: [
     "A daily front page, fully automated with no human approval step",
