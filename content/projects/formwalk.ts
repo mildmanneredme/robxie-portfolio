@@ -8,6 +8,10 @@ const formwalk: Project = {
   summary:
     "Formwalk turns floor plans and photos into a 3D home that buyers can walk around in a normal web browser. Agents and developers send one link, and people can look around each room, take the stairs and see the whole layout at once.",
   status: "Live",
+  creatorNote: [
+    "For Formwalk, I was really testing and understanding the capabilities of generating walkthrough models for real estate agents and property developers.",
+    "Of course, this capability already exists, but testing the models and seeing their accuracy, and their speed to accuracy, was quite enlightening. But clearly a workflow is still needed to refine and review the outputs from the AI.",
+  ],
   now: "The site and its example home are online, and it’s aimed at agents and developers in Bangkok first.",
   facts: [
     { label: "Status", value: "Live · Bangkok first" },

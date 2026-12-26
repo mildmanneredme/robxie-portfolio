@@ -8,6 +8,10 @@ const groovessa: Project = {
   summary:
     "An early experiment in letting software mix music by itself. Pick a length and an energy shape, and it plans a set, lines up two decks and blends from one groove to the next. You can step in at any time, then rate each blend.",
   status: "Early experiment",
+  creatorNote: [
+    "Groovessa was something I collaborated on with a colleague who is quite an active DJ.",
+    "We were looking at the idea of developing simple mixing capabilities that enable restaurant owners to curate their playlists in a much more fluid manner.",
+  ],
   now: "A small working lab that’s online to try. It’s here because it’s fun, not because it’s finished.",
   facts: [
     { label: "Status", value: "Early experiment · v0.2" },

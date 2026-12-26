@@ -8,6 +8,10 @@ const roooby: Project = {
   summary:
     "A small round gadget you can talk to. Tap it or say “Hey Roooby”, ask something, and it answers out loud while its eyes react to the conversation. It has spoken its first replies on the real device, and testing out of the house comes next.",
   status: "In development",
+  creatorNote: [
+    "Roooby is still a personal project, and something that’s very close to my heart.",
+    "The intention is to build a really personal AI agent with a real personality and real memories, ideally mimicking real emotions and feelings.",
+  ],
   now: "It has spoken its first replies on the real device. Next it has to work away from the desk.",
   facts: [
     { label: "Status", value: "Working prototype" },
