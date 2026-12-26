@@ -15,6 +15,7 @@ export function FeatureVideo({ video, name }: { video: Video; name: string }) {
   const [playing, setPlaying] = useState(false);
   const [time, setTime] = useState(0);
   const [length, setLength] = useState(0);
+  const [full, setFull] = useState(false);
 
   useEffect(() => {
     const v = ref.current;
@@ -49,6 +50,13 @@ export function FeatureVideo({ video, name }: { video: Video; name: string }) {
     };
   }, []);
 
+  // The control bar stays behind on the page in full screen, so the browser's own controls take over.
+  useEffect(() => {
+    const onChange = () => setFull(document.fullscreenElement === ref.current);
+    document.addEventListener("fullscreenchange", onChange);
+    return () => document.removeEventListener("fullscreenchange", onChange);
+  }, []);
+
   const toggle = () => {
     const v = ref.current;
     if (!v) return;
@@ -75,7 +83,8 @@ export function FeatureVideo({ video, name }: { video: Video; name: string }) {
           muted
           playsInline
           preload="metadata"
-          onClick={toggle}
+          controls={full}
+          onClick={full ? undefined : toggle}
           onPlay={() => setPlaying(true)}
           onPause={() => setPlaying(false)}
           onLoadedMetadata={(e) => setLength(e.currentTarget.duration)}
