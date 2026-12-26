@@ -8,6 +8,10 @@ const hotelDeskAi: Project = {
   summary:
     "A demo of how a duty manager could run a busy shift from a phone. The AI drafts the next action and shows its evidence, and a person approves, rejects or changes it with a swipe. The hotel and its guests are fictional, and nothing is ever sent.",
   status: "Fictional simulation",
+  creatorNote: [
+    "Hotel Desk AI is trying to build the most meaningful, simple and minimal UI that can fundamentally automate the role of hotel operations.",
+    "I think this is the future for every industry.",
+  ],
   now: "The demo is finished enough to play with, on the web or Android. It isn’t connected to any real hotel.",
   facts: [
     { label: "Status", value: "Fictional simulation · v0.10" },
