@@ -24,6 +24,10 @@ for (const p of projects) {
   file(p.slug, p.cover.src);
   file(p.slug, p.loop?.src);
   file(p.slug, p.loop?.poster);
+  file(p.slug, p.video.src);
+  file(p.slug, p.video.poster);
+  need(p.video.note.trim(), `${p.slug}: feature video has no note`);
+  need(p.video.chapters.length > 0, `${p.slug}: feature video has no chapters`);
   p.gallery?.forEach((m) => {
     file(p.slug, m.src);
     need(m.alt.trim(), `${p.slug}: gallery image ${m.src} has no alt text`);
