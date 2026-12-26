@@ -8,6 +8,7 @@ const hotelDeskAi: Project = {
   summary:
     "A demo of how a duty manager could run a busy shift from a phone. The AI drafts the next action and shows its evidence, and a person approves, rejects or changes it with a swipe. The hotel and its guests are fictional, and nothing is ever sent.",
   status: "Fictional simulation",
+  now: "The demo is finished enough to play with, on the web or Android. It isn’t connected to any real hotel.",
   facts: [
     { label: "Status", value: "Fictional simulation · v0.10" },
     { label: "Platform", value: "Android & web" },
@@ -29,12 +30,12 @@ const hotelDeskAi: Project = {
     height: 720,
     note: "Recorded from the demo. The hotel and guests are fictional.",
     chapters: [
-      "The whole shift at a glance",
-      "The most urgent comes first",
-      "See exactly what will happen",
+      "Open Hotel Desk AI: run a hotel shift from your phone",
+      "Start with what’s urgent",
+      "See what will happen",
       "Check the evidence",
       "Swipe right to approve",
-      "Every decision is logged",
+      "Look back at any time",
     ],
   },
   features: [

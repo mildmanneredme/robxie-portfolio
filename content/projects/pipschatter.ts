@@ -8,6 +8,7 @@ const pipschatter: Project = {
   summary:
     "Add your holdings, pick a voice and a delivery time. Every trading day PipsChatter researches what moved your stocks and why, writes a script, voices it, and drops a private episode into your podcast app of choice.",
   status: "Live",
+  now: "It’s live, with free and paid plans. Recent work has gone into accuracy: how holdings are valued, and which sources each episode draws on.",
   facts: [
     { label: "Status", value: "Live · paid tiers" },
     { label: "Type", value: "Subscription web app" },
@@ -30,12 +31,12 @@ const pipschatter: Project = {
     height: 720,
     note: "Recorded from the public website.",
     chapters: [
-      "A private podcast about your holdings",
-      "It starts from the stocks you own",
-      "It explains why each one moved",
-      "It reads the news to you every trading day",
-      "The feed is yours alone",
-      "It’s ready before your morning walk",
+      "Open PipsChatter: a daily podcast about your own stocks",
+      "Add the stocks you own",
+      "It finds out why each one moved",
+      "Then turns that into a short episode",
+      "Sent to a private podcast feed",
+      "Ready to play the next morning",
     ],
   },
   features: [

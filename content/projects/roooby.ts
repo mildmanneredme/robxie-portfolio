@@ -8,6 +8,7 @@ const roooby: Project = {
   summary:
     "A small round gadget you can talk to. Tap it or say “Hey Roooby”, ask something, and it answers out loud while its eyes react to the conversation. It has spoken its first replies on the real device, and testing out of the house comes next.",
   status: "In development",
+  now: "It has spoken its first replies on the real device. Next it has to work away from the desk.",
   facts: [
     { label: "Status", value: "Working prototype" },
     { label: "Type", value: "Voice gadget & Android app" },
@@ -29,12 +30,13 @@ const roooby: Project = {
     height: 720,
     note: "Recorded from a browser simulator of the round display, not the device itself.",
     chapters: [
-      "Says hello with its eyes",
-      "Tap, or say “Hey Roooby”",
-      "Thinks it over",
-      "Then talks back",
-      "Shows how it feels",
-      "Naps to save battery",
+      "Open Roooby: a pocket voice companion with a face",
+      "Wake it up",
+      "Ask it anything",
+      "It thinks",
+      "It answers out loud",
+      "It reacts to you",
+      "Then it naps",
     ],
   },
   features: [

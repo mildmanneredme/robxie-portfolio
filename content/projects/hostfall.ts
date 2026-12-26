@@ -8,6 +8,7 @@ const hostfall: Project = {
   summary:
     "A real-time strategy game that plays in the browser, on a computer or a phone. You give orders to whole squads instead of single units, and win through position, supply and formation. Hostfall is a working title, and the first playable version has one of three planned factions.",
   status: "In development",
+  now: "The first playable version is online, with one faction and full-size battles. It’s early, and plenty will change.",
   facts: [
     { label: "Status", value: "First playable · working title" },
     { label: "Platform", value: "Browser · desktop & phone" },
@@ -32,11 +33,12 @@ const hostfall: Project = {
     height: 720,
     note: "In-game footage of a test battle, sped up. It was recorded frame by frame, so it doesn’t show the game’s real frame rate.",
     chapters: [
-      "Command squads, not single soldiers",
-      "Select a whole line with one drag",
-      "March across the field",
-      "Two armies meet",
-      "Hold the line",
+      "Open Hostfall: a strategy game that runs in a browser tab",
+      "You lead squads, not single soldiers",
+      "Drag to select a whole line",
+      "Watch the enemy approach",
+      "Then hold the line",
+      "About 2,000 soldiers are in this battle",
     ],
   },
   features: [

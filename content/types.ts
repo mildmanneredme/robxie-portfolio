@@ -4,6 +4,8 @@ export type Media = {
   width: number;
   height: number;
   caption?: string;
+  /** CSS object-position for when the image is cropped, e.g. "left top" for page screenshots. */
+  position?: string;
 };
 
 export type Loop = {
@@ -37,6 +39,8 @@ export type Project = {
   summary: string;
   /** Short status label, e.g. "Live", "Draft 4". */
   status: string;
+  /** Where the project stands today, in a sentence or two. */
+  now: string;
   /** Facts shown in the hero strip. */
   facts: { label: string; value: string }[];
   links: { label: string; href: string }[];

@@ -8,6 +8,7 @@ const groovessa: Project = {
   summary:
     "An early experiment in letting software mix music by itself. Pick a length and an energy shape, and it plans a set, lines up two decks and blends from one groove to the next. You can step in at any time, then rate each blend.",
   status: "Early experiment",
+  now: "A small working lab that’s online to try. It’s here because it’s fun, not because it’s finished.",
   facts: [
     { label: "Status", value: "Early experiment · v0.2" },
     { label: "Type", value: "Browser music lab" },
@@ -29,11 +30,11 @@ const groovessa: Project = {
     height: 720,
     note: "Recorded from the live prototype. This video has no sound.",
     chapters: [
-      "An autonomous mixing lab",
-      "Choose the shape of the night",
-      "It lines up two decks and blends them",
-      "See what it plans to play next",
-      "Rate each blend, smooth or rough",
+      "Open Groovessa: a DJ that plans its own set",
+      "Choose a length and an energy, then start",
+      "It mixes from one deck to the other",
+      "Tell it how the blend felt",
+      "See what’s coming up in the set",
     ],
   },
   features: [

@@ -8,6 +8,7 @@ const formwalk: Project = {
   summary:
     "Formwalk turns floor plans and photos into a 3D home that buyers can walk around in a normal web browser. Agents and developers send one link, and people can look around each room, take the stairs and see the whole layout at once.",
   status: "Live",
+  now: "The site and its example home are online, and it’s aimed at agents and developers in Bangkok first.",
   facts: [
     { label: "Status", value: "Live · Bangkok first" },
     { label: "Type", value: "Service for agents & developers" },
@@ -29,13 +30,15 @@ const formwalk: Project = {
     height: 720,
     note: "Recorded from the walkthrough. The example home is reconstructed, so some details are estimated.",
     chapters: [
-      "Step inside from a browser",
-      "Look around every room",
-      "Take the stairs between floors",
+      "Open Formwalk: walk through a home from your browser",
+      "Step inside",
+      "Look around each room",
+      "Take the stairs to the lower floor",
       "Get a feel for the bedroom",
-      "Switch the furniture on and off",
+      "Turn the furniture off",
+      "And see the bare space",
       "Step out to the terrace",
-      "Turn the whole home as a model",
+      "See the whole home at once",
     ],
   },
   features: [

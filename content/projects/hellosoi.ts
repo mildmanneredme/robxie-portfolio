@@ -16,6 +16,7 @@ const hellosoi: Project = {
   summary:
     "A small studio offer: distinctive, affordable restaurant websites that greet guests in their own language. The site pairs Bangkok street imagery with a background film and a gallery of fully designed concept restaurants, each with its own layout and personality.",
   status: "Live",
+  now: "The site and its concept restaurants are online. It isn’t taking orders yet.",
   facts: [
     { label: "Status", value: "Live · pre-launch" },
     { label: "Type", value: "Service business" },
@@ -37,10 +38,15 @@ const hellosoi: Project = {
     height: 720,
     note: "Recorded from the site. The restaurants are illustrative concepts.",
     chapters: [
-      "A website as good as the food",
-      "One menu in Mandarin, Hindi, Spanish and more",
-      "Each restaurant gets its own look",
-      "No two sites alike",
+      "Open HelloSoi: websites for Bangkok’s independent restaurants",
+      "A menu every guest can read",
+      "In Mandarin",
+      "In Hindi",
+      "In Spanish, and more",
+      "A beach bar gets its own look",
+      "So does an ice-cream shop",
+      "And a quiet tea house",
+      "And a supper club",
     ],
   },
   features: [

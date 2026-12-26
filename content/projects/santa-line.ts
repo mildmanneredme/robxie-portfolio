@@ -8,6 +8,7 @@ const santaLine: Project = {
   summary:
     "A parent books a time, tells Santa a little about their child, and stays close by while the phone rings. Santa answers live, knows the child’s name and their good news from the year, and listens to what they have to say. Bookings open each December.",
   status: "Live · seasonal",
+  now: "Santa has hung up for this year. The site stays online and bookings open again on 1 December 2027.",
   facts: [
     { label: "Status", value: "Live · reopens 1 Dec 2027" },
     { label: "Type", value: "Seasonal web app" },
@@ -29,12 +30,15 @@ const santaLine: Project = {
     height: 720,
     note: "Recorded from the app with a made-up child and family.",
     chapters: [
-      "Santa calls your child by name",
-      "A parent books in four short steps",
-      "Tell Santa the good news, the wishes and the pet’s name",
-      "Pick a time in your own time zone",
-      "The booking is confirmed",
+      "Open Santa Line: a real phone call with Santa, booked by a parent",
+      "Say who it’s for",
+      "Tell Santa what matters",
+      "Pick a time",
+      "Give your consent",
+      "It’s booked",
       "The phone rings",
+      "They talk with Santa",
+      "Or call for a special moment",
     ],
   },
   features: [

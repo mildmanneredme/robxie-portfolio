@@ -8,6 +8,7 @@ const vacaywise: Project = {
   summary:
     "Describe your Phuket trip in plain words and VacayWise asks a couple of useful questions, then recommends one stay with its reasons, the catches and ideas for each day. It is free to use and needs no sign-up.",
   status: "Live",
+  now: "It’s open to anyone planning a trip to Phuket, for free. Other destinations will have to wait.",
   facts: [
     { label: "Status", value: "Live · Phuket first" },
     { label: "Type", value: "AI travel adviser" },
@@ -29,12 +30,14 @@ const vacaywise: Project = {
     height: 720,
     note: "Recorded from the app with an example trip, scripted replies and made-up hotels.",
     chapters: [
-      "Plan Phuket by just talking",
-      "Describe the trip in plain words",
-      "It compares options and asks what it needs to know",
-      "One clear pick, with reasons and catches",
-      "A day-by-day plan",
-      "Hotels can’t pay to be recommended",
+      "Open VacayWise: an AI travel adviser for Phuket",
+      "Describe your trip in plain words",
+      "It compares places that could fit",
+      "It asks what it needs to know",
+      "You get one clear pick",
+      "With its reasons, and what to watch for",
+      "And ideas for each day",
+      "Or start from a feeling",
     ],
   },
   features: [

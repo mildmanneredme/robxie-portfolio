@@ -8,10 +8,11 @@ const lumen: Project = {
   summary:
     "Adrian Marsh helped build Silicon Valley, then walked away to teach ethics. When his name surfaces in a conspiracy he knows nothing about, he is pulled into a covert network of specialists (Tallinn, Berlin, Geneva, Reykjavik, Davos, Washington) building a single weapon: total, irreversible transparency. Hunting them are a council of billionaires and a meticulous contract killer.",
   status: "Private reading room",
+  now: "The latest full draft is about 138,000 words. Invited readers can read or listen in a private reading room.",
   facts: [
     { label: "Access", value: "Reading room · access code required" },
     { label: "Genre", value: "Techno-thriller" },
-    { label: "Length", value: "~147,000 words" },
+    { label: "Length", value: "~138,000 words" },
   ],
   links: [{ label: "Visit reading room (access code required)", href: "https://lumen-phi-five.vercel.app/" }],
   accent: "#C9A227",
@@ -30,12 +31,13 @@ const lumen: Project = {
     height: 720,
     note: "Artwork from the reading room, with no spoilers.",
     chapters: [
+      "Open Lumen: a novel in a private reading room",
       "A city built on secrets",
       "One man who walked away",
       "He teaches ethics now",
-      "Who shapes whom?",
-      "Total, irreversible light",
-      "The cover",
+      "Until someone starts to shape his story",
+      "The weapon is total transparency",
+      "Read it by invitation",
     ],
   },
   features: [

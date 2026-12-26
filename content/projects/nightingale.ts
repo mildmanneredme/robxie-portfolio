@@ -8,6 +8,7 @@ const nightingale: Project = {
   summary:
     "A concept for affordable, on-demand consultations. An AI agent handles the intake conversation and prepares a clinical summary, and a credentialed doctor reviews, amends or rejects it before anything reaches the patient. Aimed at people who wait weeks for a GP, including rural Australia and Southeast Asia.",
   status: "Concept & early build",
+  now: "The interface and the clinical safety rules are designed, and an early version of the web app and its server exist. No real patients or doctors use it.",
   facts: [
     { label: "Status", value: "Concept · early build" },
     { label: "Type", value: "Health service" },
@@ -29,12 +30,12 @@ const nightingale: Project = {
     height: 720,
     note: "Made from interface designs. The patients and doctors are fictional.",
     chapters: [
-      "Start a consultation from home",
+      "Open Nightingale: see a doctor from home",
       "Talk it through with an AI intake agent",
       "Add a photo if it helps",
-      "A doctor picks it up from the queue",
+      "A doctor opens it from their queue",
       "They read the summary and the full chat",
-      "They change anything that isn’t right",
+      "They fix anything that isn’t right, then send",
       "Only then does the patient get advice",
     ],
   },

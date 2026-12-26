@@ -1,21 +1,30 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { FeatureVideo as Video } from "@/content/types";
+
+const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 
 /**
  * The walkthrough film at the top of a project page. It plays silently while on screen, unless the
- * visitor prefers reduced motion or has paused it themselves; the native controls always work.
+ * visitor prefers reduced motion or has paused it themselves. The control bar sits beneath the
+ * footage because the captions are part of the picture.
  */
 export function FeatureVideo({ video, name }: { video: Video; name: string }) {
   const ref = useRef<HTMLVideoElement>(null);
+  const [playing, setPlaying] = useState(false);
+  const [time, setTime] = useState(0);
+  const [length, setLength] = useState(0);
 
   useEffect(() => {
     const v = ref.current;
-    if (!v || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (!v) return;
+    // The metadata can arrive before React attaches its handlers.
+    if (v.duration) setLength(v.duration);
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     let onScreen = false;
     let pausedByVisitor = false;
-    // A pause while the film is still on screen came from the controls, not from scrolling away.
+    // A pause while the film is still on screen came from the visitor, not from scrolling away.
     const onPause = () => {
       if (onScreen && !v.ended) pausedByVisitor = true;
     };
@@ -40,26 +49,83 @@ export function FeatureVideo({ video, name }: { video: Video; name: string }) {
     };
   }, []);
 
+  const toggle = () => {
+    const v = ref.current;
+    if (!v) return;
+    if (v.paused) v.play().catch(() => {});
+    else v.pause();
+  };
+
+  const fullScreen = () => {
+    const v = ref.current as (HTMLVideoElement & { webkitEnterFullscreen?: () => void }) | null;
+    if (v?.requestFullscreen) v.requestFullscreen().catch(() => {});
+    else v?.webkitEnterFullscreen?.(); // iPhone
+  };
+
   return (
     <figure>
-      <video
-        ref={ref}
-        className="block w-full rounded-2xl bg-paper-2 ring-1 ring-line"
-        style={{ aspectRatio: `${video.width} / ${video.height}`, objectFit: "contain" }}
-        src={video.src}
-        poster={video.poster}
-        aria-label={`${name}: feature walkthrough video`}
-        controls
-        muted
-        playsInline
-        preload="metadata"
-      />
-      <figcaption className="mt-4 flex flex-col gap-2 text-ink-2 md:flex-row md:justify-between md:gap-10">
+      <div className="panel p-2 sm:p-2.5">
+        <video
+          ref={ref}
+          className="block w-full cursor-pointer rounded-control bg-paper object-contain"
+          style={{ aspectRatio: `${video.width} / ${video.height}` }}
+          src={video.src}
+          poster={video.poster}
+          aria-label={`${name}: feature walkthrough video`}
+          muted
+          playsInline
+          preload="metadata"
+          onClick={toggle}
+          onPlay={() => setPlaying(true)}
+          onPause={() => setPlaying(false)}
+          onLoadedMetadata={(e) => setLength(e.currentTarget.duration)}
+          onTimeUpdate={(e) => setTime(e.currentTarget.currentTime)}
+        />
+        <div className="small flex items-center gap-3 pt-2 tabular-nums sm:gap-[1.125rem] sm:pt-2.5">
+          <button
+            type="button"
+            onClick={toggle}
+            aria-label={playing ? "Pause video" : "Play video"}
+            className="grid h-11 w-11 shrink-0 cursor-pointer place-items-center rounded-control bg-ink text-paper hover:bg-white"
+          >
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d={playing ? "M6.5 5h4v14h-4zM13.5 5h4v14h-4z" : "M7 4.5v15l12.5-7.5z"} />
+            </svg>
+          </button>
+          <span>{clock(time)}</span>
+          <input
+            type="range"
+            className="scrubber min-w-0 flex-1"
+            aria-label="Position in video"
+            aria-valuetext={`${clock(time)} of ${clock(length)}`}
+            min={0}
+            max={length || 1}
+            step={0.1}
+            value={time}
+            style={{ "--played": `${length ? (time / length) * 100 : 0}%` } as React.CSSProperties}
+            onChange={(e) => {
+              const t = Number(e.currentTarget.value);
+              setTime(t);
+              if (ref.current) ref.current.currentTime = t;
+            }}
+          />
+          <span>{clock(length)}</span>
+          <button
+            type="button"
+            onClick={fullScreen}
+            aria-label="Full screen"
+            className="grid h-11 w-11 shrink-0 cursor-pointer place-items-center rounded-control text-ink-2 hover:text-ink"
+          >
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <figcaption className="small mt-4 grid gap-x-16 gap-y-2 text-ink-2 md:grid-cols-2">
         <span className="max-w-xl">{video.note}</span>
-        <details className="shrink-0 md:max-w-md">
-          <summary className="cursor-pointer text-ink underline decoration-line underline-offset-4 hover:decoration-ink">
-            What the video shows
-          </summary>
+        <details className="md:justify-self-end">
+          <summary className="cursor-pointer text-ink">What the video shows</summary>
           <ol className="mt-3 list-decimal space-y-1 pl-5">
             {video.chapters.map((c) => (
               <li key={c}>{c}</li>

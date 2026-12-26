@@ -8,6 +8,7 @@ const otherwise: Project = {
   summary:
     "Take a position on a tricky question and defend it against an AI coach that plays devil’s advocate. After three exchanges you get a score on six thinking skills, one thing you did well, and one thing to try next time.",
   status: "In development",
+  now: "The main loop works from start to finish: take a stand, defend it, get scored. A small private preview is running on Android.",
   facts: [
     { label: "Status", value: "Private preview · v0.5" },
     { label: "Platform", value: "Android" },
@@ -29,13 +30,13 @@ const otherwise: Project = {
     height: 720,
     note: "Recorded from the app with sample answers and scores.",
     chapters: [
-      "A new challenge every day",
-      "Take a stand and say how sure you are",
-      "Defend it against the coach",
-      "Get scored on six skills",
+      "Open Otherwise: a gym for your thinking",
+      "Take a stand",
+      "Defend it",
+      "Get your score",
       "See what to work on",
-      "Watch your thinking improve",
-      "Short lessons in between",
+      "Watch yourself improve",
+      "Learn between spars",
     ],
   },
   features: [

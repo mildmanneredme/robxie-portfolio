@@ -23,6 +23,7 @@ const dreamweavel: Project = {
   summary:
     "Parents enter a child’s name, age and interests, add a custom character if they like, and choose an art style. Dreamweavel writes the story, illustrates every page with consistent characters, and narrates it with read-along highlighting that helps kids learn to read.",
   status: "Live",
+  now: "It’s live. Parents who sign in now land on a home page built around their own books, and the library is quicker to recover when something stalls.",
   facts: [
     { label: "Status", value: "Live" },
     { label: "Type", value: "Consumer web app" },
@@ -45,11 +46,13 @@ const dreamweavel: Project = {
     height: 720,
     note: "Recorded from the app with a sample child and sample books.",
     chapters: [
+      "Open Dreamweavel: picture books starring your child",
       "Choose who the story is about",
       "Type an idea, however silly",
       "Pick an art style",
-      "Every page is written and painted for them",
-      "Books from a pop-up palace to a day made of clay",
+      "A book like this one comes back",
+      "It could be a pop-up palace",
+      "Or a day made of clay",
     ],
   },
   features: [
@@ -60,9 +63,9 @@ const dreamweavel: Project = {
     "A personal library with a page-flip reader",
     "Credit packs and a monthly plan through Stripe; ten interface languages",
   ],
-  stack: ["React 19", "TypeScript", "Vite", "Tailwind", "Firebase", "Vercel Functions", "Gemini", "Replicate", "Gemini TTS", "Stripe"],
+  stack: ["React 19", "TypeScript", "Vite", "Tailwind", "Firebase", "Vercel Functions", "OpenAI", "Gemini", "Replicate", "Gemini TTS", "Stripe"],
   pipeline: [
-    { step: "Outline", detail: "Gemini writes the story and per-page image prompts to a strict JSON schema." },
+    { step: "Outline", detail: "A language model writes the story and per-page image prompts to a strict JSON schema." },
     { step: "Illustrate", detail: "Cover, back cover and pages render in parallel on Replicate image models, with character references for consistency." },
     { step: "Narrate", detail: "Narration audio is prepared in the background while pages render." },
     { step: "Charge", detail: "A credit is only deducted once the book completes, so failed runs cost nothing." },
