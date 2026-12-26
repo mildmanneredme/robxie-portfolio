@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Arrow } from "@/components/Arrow";
 import { BookCover } from "@/components/BookCover";
+import { FeatureVideo } from "@/components/FeatureVideo";
 import { LoopVideo } from "@/components/LoopVideo";
-import { Reveal } from "@/components/Reveal";
+import { Status } from "@/components/Status";
 import { getProject, projects } from "@/content";
 import type { Media } from "@/content/types";
 
@@ -35,130 +37,124 @@ export default async function ProjectPage({ params }: Props) {
   const isBook = p.group === "writing";
 
   return (
-    <article style={{ "--accent": p.accent, "--on-accent": p.onAccent } as React.CSSProperties}>
-      {/* Hero */}
-      <header className="wrap pt-10 sm:pt-16">
-        <Link href="/#work" className="label text-ink-2 hover:text-ink">← All work</Link>
-        <div className={`mt-8 grid gap-10 ${isBook ? "md:grid-cols-[1fr_minmax(0,20rem)] md:items-end" : ""}`}>
-          <div>
-            <span className="label inline-block rounded-full bg-accent px-2.5 py-1 text-on-accent">{p.status}</span>
-            <h1 className="mt-5 font-display text-5xl leading-none tracking-tight sm:text-7xl">{p.name}</h1>
-            <p className="mt-5 max-w-3xl font-display text-2xl leading-snug text-ink-2 sm:text-3xl">{p.pitch}</p>
-            {p.links.length > 0 && (
-              <div className="mt-8 flex flex-wrap gap-3">
-                {p.links.map((l) => (
-                  <a
-                    key={l.href}
-                    href={l.href}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-on-accent transition hover:opacity-90"
-                  >
-                    {l.label} ↗
-                  </a>
-                ))}
-              </div>
-            )}
-          </div>
-          {isBook && (
-            <div className="mx-auto w-56 md:w-full">
-              <BookCover project={p} sizes="320px" priority />
+    <article>
+      <header className={`wrap pt-10 sm:pt-16 ${isBook ? "grid gap-12 md:grid-cols-[1fr_minmax(0,20rem)] md:items-end" : ""}`}>
+        <div>
+          <Status project={p} />
+          <h1 className="title-1 mt-4">{p.name}</h1>
+          <p className="mt-4 max-w-3xl text-[clamp(1.25rem,2.2vw,1.75rem)] leading-[1.4] tracking-[-0.015em] text-ink-2">{p.pitch}</p>
+          {p.links.length > 0 && (
+            <div className="mt-8 flex flex-wrap gap-3">
+              {p.links.map((l, n) => (
+                <a key={l.href} href={l.href} target="_blank" rel="noreferrer" className={`btn ${n > 0 ? "btn-quiet" : ""}`}>
+                  {l.label} <Arrow />
+                </a>
+              ))}
             </div>
           )}
         </div>
-
-        <dl className="mt-12 grid grid-cols-1 gap-6 border-y border-line py-6 sm:grid-cols-3">
-          {p.facts.map((f) => (
-            <div key={f.label}>
-              <dt className="label text-ink-2">{f.label}</dt>
-              <dd className="mt-1 text-lg">{f.value}</dd>
-            </div>
-          ))}
-        </dl>
+        {isBook && (
+          <div className="mx-auto w-56 md:w-full">
+            <BookCover project={p} sizes="320px" priority />
+          </div>
+        )}
       </header>
 
-      {!isBook && (
-        <div className="wrap mt-10">
-          <div
-            className="relative overflow-hidden rounded-2xl bg-paper-2 ring-1 ring-line"
-            style={{ aspectRatio: `${p.cover.width} / ${p.cover.height}` }}
-          >
-            <Image src={p.cover.src} alt={p.cover.alt} fill priority sizes="(min-width: 1216px) 1152px, 100vw" className="object-cover" />
-            {p.loop && <LoopVideo loop={p.loop} className="absolute inset-0 h-full w-full object-cover" />}
+      {p.video ? (
+        <div className="wrap mt-12">
+          <FeatureVideo video={p.video} name={p.name} />
+        </div>
+      ) : !isBook && (
+        <div className="wrap mt-12">
+          <div className="panel p-2 sm:p-2.5">
+            <div
+              className="relative overflow-hidden rounded-control bg-paper"
+              style={{ aspectRatio: `${p.cover.width} / ${p.cover.height}` }}
+            >
+              <Image src={p.cover.src} alt={p.cover.alt} fill priority sizes="(min-width: 1312px) 1228px, 100vw" className="object-cover" />
+              {p.loop && <LoopVideo loop={p.loop} className="absolute inset-0 h-full w-full object-cover" />}
+            </div>
           </div>
         </div>
       )}
 
-      {/* What it does */}
+      <dl className="wrap mt-12 grid sm:grid-cols-3 sm:gap-x-5">
+        {p.facts.map((f) => (
+          <div key={f.label} className="flex justify-between gap-4 border-t border-line py-3.5 sm:block">
+            <dt className="text-ink-2">{f.label}</dt>
+            <dd className="text-right sm:mt-1 sm:text-left">{f.value}</dd>
+          </div>
+        ))}
+      </dl>
+
       <Section title={isBook ? "The story" : "What it does"}>
-        <p className="text-xl leading-relaxed">{p.summary}</p>
+        <p className="text-[clamp(1.25rem,1.8vw,1.5rem)] leading-[1.5] tracking-[-0.01em]">{p.summary}</p>
         {p.audio?.map((a) => (
-          <figure key={a.src} className="mt-8 rounded-xl bg-paper-2 p-5 ring-1 ring-line">
-            <figcaption className="label mb-3 text-ink-2">▶ {a.title}</figcaption>
+          <figure key={a.src} className="panel mt-8 p-5">
+            <figcaption className="mb-3">{a.title}</figcaption>
             <audio controls preload="none" src={a.src} className="w-full" />
           </figure>
         ))}
-        <h3 className="label mt-10 text-ink-2">{isBook ? "Themes" : "Features"}</h3>
-        <ul className="mt-4 grid gap-x-8 gap-y-3 sm:grid-cols-2">
+        <h3 className="title-3 mt-12">{isBook ? "Themes" : "Features"}</h3>
+        <ul className="mt-4 grid gap-x-10 sm:grid-cols-2">
           {p.features.map((f) => (
-            <li key={f} className="flex gap-3">
-              <span aria-hidden className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
-              <span>{f}</span>
-            </li>
+            <li key={f} className="border-t border-line py-3.5 text-ink-2">{f}</li>
           ))}
         </ul>
       </Section>
 
       {p.gallery && p.gallery.length > 0 && (
-        <div className="wrap mt-16">
-          {p.galleryTitle && <h3 className="label mb-6 text-ink-2">{p.galleryTitle}</h3>}
+        <div className="wrap mt-24">
+          {p.galleryTitle && <h2 className="title-2 mb-7">{p.galleryTitle}</h2>}
           <Gallery items={p.gallery} />
         </div>
       )}
 
-      {/* How it's built */}
       <Section title={isBook ? "How it’s being written" : "How it’s built"}>
         {p.pipeline && (
-          <ol className="relative grid gap-5 sm:grid-cols-2 md:grid-cols-[repeat(auto-fit,minmax(8.25rem,1fr))]">
-            {p.pipeline.map((s, n) => (
-              <li key={s.step} className="relative border-t-2 border-accent pt-4">
-                <span className="label text-ink-2">{String(n + 1).padStart(2, "0")}</span>
-                <p className="mt-1 font-display text-xl">{s.step}</p>
-                <p className="mt-2 text-sm leading-relaxed text-ink-2">{s.detail}</p>
+          <ol className="panel px-5 py-1 sm:px-7">
+            {p.pipeline.map((s) => (
+              <li key={s.step} className="grid gap-x-8 gap-y-1 border-t border-line py-[1.125rem] first:border-t-0 sm:grid-cols-[9rem_1fr]">
+                <h3 className="title-3">{s.step}</h3>
+                <p className="text-ink-2 sm:pt-0.5">{s.detail}</p>
               </li>
             ))}
           </ol>
         )}
-        <ul className="mt-10 space-y-3 text-lg">
+        <ul className="mt-10 space-y-4">
           {p.architecture.map((a) => (
             <li key={a}>{a}</li>
           ))}
         </ul>
-        <h3 className="label mt-10 text-ink-2">{isBook ? "Tools" : "Stack"}</h3>
+        <h3 className="title-3 mt-12">{isBook ? "Tools" : "Stack"}</h3>
         <ul className="mt-4 flex flex-wrap gap-2">
           {p.stack.map((s) => (
-            <li key={s} className="label rounded-full px-3 py-1.5 ring-1 ring-line">{s}</li>
+            <li key={s} className="small rounded-control border border-line px-3 py-1.5 text-ink-2">{s}</li>
           ))}
         </ul>
       </Section>
 
-      {p.next && (
-        <Section title="Where it’s at">
-          <p className="text-xl">{p.status}. Next up:</p>
-          <ul className="mt-4 space-y-2 text-lg text-ink-2">
-            {p.next.map((n) => (
-              <li key={n}>→ {n}</li>
-            ))}
-          </ul>
-        </Section>
-      )}
+      <Section title="Where it’s at">
+        <p className="text-[clamp(1.25rem,1.8vw,1.5rem)] leading-[1.5] tracking-[-0.01em]">{p.now}</p>
+        {p.next && (
+          <>
+            <h3 className="title-3 mt-12">Next up</h3>
+            <ul className="mt-4">
+              {p.next.map((n) => (
+                <li key={n} className="border-t border-line py-3.5 text-ink-2">{n}</li>
+              ))}
+            </ul>
+          </>
+        )}
+      </Section>
 
-      <nav className="wrap mt-28">
-        <Link href={`/projects/${nextProject.slug}`} className="group block border-t border-line pt-8">
-          <span className="label text-ink-2">Next project</span>
-          <span className="mt-2 block font-display text-4xl tracking-tight transition group-hover:translate-x-2 sm:text-5xl">
-            {nextProject.name} →
+      <nav aria-label="Next project" className="mt-28 border-t border-line">
+        <Link href={`/projects/${nextProject.slug}`} className="wrap flex items-center justify-between gap-6 py-9">
+          <span>
+            <span className="small block text-ink-2">Next project</span>
+            <span className="title-2 mt-1 block">{nextProject.name}</span>
           </span>
+          <Arrow size={32} />
         </Link>
       </nav>
     </article>
@@ -167,27 +163,27 @@ export default async function ProjectPage({ params }: Props) {
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
-    <Reveal className="wrap mt-24 grid gap-6 md:grid-cols-[minmax(0,14rem)_1fr] md:gap-12">
-      <h2 className="font-display text-3xl tracking-tight">{title}</h2>
-      <div className="min-w-0 max-w-3xl">{children}</div>
-    </Reveal>
+    <section className="wrap mt-24 grid gap-x-16 gap-y-6 md:grid-cols-[1fr_3fr]">
+      <h2 className="title-2">{title}</h2>
+      <div className="min-w-0 max-w-[51rem]">{children}</div>
+    </section>
   );
 }
 
 function Gallery({ items }: { items: Media[] }) {
   return (
-    <div className="columns-1 gap-6 sm:columns-2 lg:columns-3">
+    <div className="columns-1 gap-5 sm:columns-2 lg:columns-3">
       {items.map((m) => (
-        <figure key={m.src} className="mb-6 break-inside-avoid">
+        <figure key={m.src} className="panel mb-5 break-inside-avoid p-2.5">
           <Image
             src={m.src}
             alt={m.alt}
             width={m.width}
             height={m.height}
             sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-            className="w-full rounded-xl ring-1 ring-line"
+            className="w-full rounded-control"
           />
-          {m.caption && <figcaption className="label mt-2 text-ink-2">{m.caption}</figcaption>}
+          {m.caption && <figcaption className="small px-2 pb-1 pt-3 text-ink-2">{m.caption}</figcaption>}
         </figure>
       ))}
     </div>
