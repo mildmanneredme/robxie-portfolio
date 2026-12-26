@@ -28,15 +28,50 @@ const nightingale: Project = {
     poster: "/projects/nightingale/feature-poster.webp",
     width: 1280,
     height: 720,
-    note: "Made from interface designs. The patients and doctors are fictional.",
+    note: "Recorded from the early web app with made-up data. The patient, doctor and conversation are fictional.",
     chapters: [
-      "Open Nightingale: see a doctor from home",
-      "Talk it through with an AI intake agent",
-      "Add a photo if it helps",
-      "A doctor opens it from their queue",
-      "They read the summary and the full chat",
-      "They fix anything that isn’t right, then send",
-      "Only then does the patient get advice",
+      {
+        at: 0,
+        title: "The patient calls in",
+        shows: [
+          "Nightingale: see a doctor from home",
+          "Start when you need to",
+          "Talk it through, or type instead",
+          "An AI assistant asks the usual questions",
+          "It takes notes as you speak",
+          "Add a photo if it helps",
+        ],
+      },
+      {
+        at: 29.9,
+        title: "A doctor decides",
+        shows: [
+          "A doctor sees who is waiting",
+          "They read the notes and the transcript",
+          "The AI has drafted a reply",
+          "The doctor changes it, then sends",
+        ],
+      },
+      {
+        at: 52.8,
+        title: "The answer arrives",
+        shows: [
+          "Only then does the patient hear back",
+          "With clear next steps",
+          "Doctors choose their hours and daily limit",
+        ],
+      },
+      {
+        at: 66.7,
+        title: "How it works",
+        shows: [
+          "Listen: A live AI voice runs the interview and watches for emergencies.",
+          "Protect: Names and contact details are removed before the AI reads the case.",
+          "Draft: It writes clinical notes, possible causes and a reply.",
+          "Approve: Nothing reaches a patient until a doctor signs it off.",
+          "Record: Every decision goes into a log that can’t be edited.",
+        ],
+      },
     ],
   },
   features: [

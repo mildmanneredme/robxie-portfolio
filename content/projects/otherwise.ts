@@ -30,13 +30,46 @@ const otherwise: Project = {
     height: 720,
     note: "Recorded from the app with sample answers and scores.",
     chapters: [
-      "Open Otherwise: a gym for your thinking",
-      "Take a stand",
-      "Defend it",
-      "Get your score",
-      "See what to work on",
-      "Watch yourself improve",
-      "Learn between spars",
+      {
+        at: 0,
+        title: "Take a stand",
+        shows: [
+          "Otherwise: a gym for your thinking.",
+          "Pick your opponent",
+          "Choose a question",
+          "Take a stand",
+        ],
+      },
+      {
+        at: 21.1,
+        title: "Defend it",
+        shows: [
+          "The coach finds the weak spot",
+          "Answer, and it digs deeper",
+          "Three rounds in all",
+          "Say where you land",
+        ],
+      },
+      {
+        at: 44.6,
+        title: "Get better",
+        shows: [
+          "Get your score",
+          "Know what to try next",
+          "Watch yourself improve",
+          "Learn between spars",
+        ],
+      },
+      {
+        at: 68.2,
+        title: "How it works",
+        shows: [
+          "Stand: Your position and your confidence are the starting point.",
+          "Spar: An AI coach looks for the weakest link and presses on it.",
+          "Land: You revise your view, and how sure you are of it.",
+          "Score: The reply follows a strict format, so every score adds up.",
+        ],
+      },
     ],
   },
   features: [

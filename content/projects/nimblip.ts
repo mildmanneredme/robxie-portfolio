@@ -31,13 +31,55 @@ const nimblip: Project = {
     height: 720,
     note: "Captured in the game.",
     chapters: [
-      "Open NimBlip: a cozy tycoon game about running an AI startup",
-      "Build your own AI lab",
-      "Research a better model",
-      "Set your offer and find your market",
-      "Make room for the team",
-      "Raise funding and plan your runway",
-      "Grow from one desk to a campus",
+      {
+        at: 0,
+        title: "Start small",
+        shows: [
+          "NimBlip: a cozy game about running an AI startup",
+          "You begin with one desk and big ideas",
+          "Set how tough the business will be",
+        ],
+      },
+      {
+        at: 13,
+        title: "Build the business",
+        shows: [
+          "Hire researchers, engineers and sales",
+          "Pick what your AI should get better at",
+          "Set a price, a free trial and a plan",
+          "See where customers come and go",
+          "Furnish the office and watch them settle in",
+        ],
+      },
+      {
+        at: 36,
+        title: "Handle surprises",
+        shows: [
+          "Three rivals want the same customers",
+          "Then the market shifts",
+          "Read what changed, and why",
+        ],
+      },
+      {
+        at: 50.2,
+        title: "Grow",
+        shows: [
+          "Raise money, with strings attached",
+          "Move into bigger offices",
+          "Until one desk becomes a campus",
+        ],
+      },
+      {
+        at: 63.6,
+        title: "How it works",
+        shows: [
+          "Simulate: A day-by-day model of customers, rivals, staff and cash runs underneath.",
+          "Compete: Rival labs plan, research and launch their own models.",
+          "Draw: The office is live 3D, so every hire walks in and takes a desk.",
+          "Make: Characters start as concept art, become 3D models, then get tidied by hand.",
+          "Test: Automated players run whole companies to check the balance.",
+        ],
+      },
     ],
   },
   features: [

@@ -31,13 +31,45 @@ const heardvine: Project = {
     height: 720,
     note: "Recorded from the site with a demo edition. The shows, people and quotes are made up.",
     chapters: [
-      "Open Heardvine: the news, as heard on podcasts",
-      "Play the quote behind a headline",
-      "Skim the other sections",
-      "Open a story to see who said it",
-      "Read an edition for one topic",
-      "Browse every show it listens to",
-      "And follow the ones you like",
+      {
+        at: 0,
+        title: "Read the front page",
+        shows: [
+          "Heardvine: the news, as heard on podcasts",
+          "A front page made from podcasts",
+          "Press play to hear the exact moment",
+          "Finance, travel, tech and AI, every edition",
+          "The wire shows what was picked up, and when",
+        ],
+      },
+      {
+        at: 23.4,
+        title: "Check the source",
+        shows: [
+          "Open a story",
+          "See who said it, on which show",
+        ],
+      },
+      {
+        at: 30.7,
+        title: "Browse the shows",
+        shows: [
+          "Follow just one topic",
+          "Look through every show it listens to",
+          "See everything it heard on one show",
+        ],
+      },
+      {
+        at: 43,
+        title: "How it works",
+        shows: [
+          "Listen: Each run checks the feeds of more than 125 podcasts for new episodes.",
+          "Transcribe: Episodes become text, using free transcripts when they exist.",
+          "Extract: AI pulls out what’s newsworthy, with the quote and the timestamp.",
+          "Edit: A second pass ranks the stories and writes the headlines.",
+          "Publish: The new edition goes live on its own.",
+        ],
+      },
     ],
   },
   features: [

@@ -31,14 +31,48 @@ const hostfall: Project = {
     poster: "/projects/hostfall/feature-poster.webp",
     width: 1280,
     height: 720,
-    note: "In-game footage of a test battle, sped up. It was recorded frame by frame, so it doesn’t show the game’s real frame rate.",
+    note: "In-game footage, sped up. It was recorded frame by frame, so it doesn’t show the game’s real frame rate.",
     chapters: [
-      "Open Hostfall: a strategy game that runs in a browser tab",
-      "You lead squads, not single soldiers",
-      "Drag to select a whole line",
-      "Watch the enemy approach",
-      "Then hold the line",
-      "About 2,000 soldiers are in this battle",
+      {
+        at: 0,
+        title: "Start a match",
+        shows: [
+          "Hostfall: a strategy game that runs in a browser tab",
+          "Choose the rival, the map and the army",
+        ],
+      },
+      {
+        at: 11.6,
+        title: "Lead squads",
+        shows: [
+          "You start with a fortress. Train a squad",
+          "Select a few squads and send them out",
+        ],
+      },
+      {
+        at: 24.3,
+        title: "Fight a battle",
+        shows: [
+          "Every order goes to a whole squad",
+          "The enemy line comes into view",
+          "Then the two armies meet",
+          "Zoom in to see each soldier",
+          "Pull back to read the whole field",
+          "It’s built for up to 10,000 soldiers",
+          "The same game fits on a phone",
+        ],
+      },
+      {
+        at: 50.1,
+        title: "How it works",
+        shows: [
+          "Order: A tap or drag becomes one command for a whole squad.",
+          "Simulate: A separate worker advances the battle ten times a second.",
+          "Draw: Armies are drawn in batches, with motion smoothed in between.",
+          "Replay: Only your orders are saved. Run them again and you get the same battle.",
+          "Grow: Two more factions are planned, and each breaks a different rule.",
+        ],
+      },
     ],
   },
   features: [

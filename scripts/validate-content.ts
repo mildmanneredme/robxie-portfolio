@@ -27,7 +27,11 @@ for (const p of projects) {
   file(p.slug, p.video.src);
   file(p.slug, p.video.poster);
   need(p.video.note.trim(), `${p.slug}: feature video has no note`);
-  need(p.video.chapters.length > 0, `${p.slug}: feature video has no chapters`);
+  need(p.video.chapters[0]?.at === 0, `${p.slug}: feature video chapters must start at 0`);
+  p.video.chapters.forEach((c, i, all) => {
+    need(c.title.trim() && c.shows.length > 0, `${p.slug}: video chapter ${i + 1} is empty`);
+    need(i === 0 || c.at > all[i - 1].at, `${p.slug}: video chapter "${c.title}" is out of order`);
+  });
   p.gallery?.forEach((m) => {
     file(p.slug, m.src);
     need(m.alt.trim(), `${p.slug}: gallery image ${m.src} has no alt text`);

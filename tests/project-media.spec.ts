@@ -52,3 +52,33 @@ for (const p of projects) {
     await expect(page.getByText(p.now, { exact: true })).toBeVisible();
   });
 }
+
+test("a chapter button jumps to that part of the film", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  const { video: film } = projects.find((p) => p.slug === "lumen")!;
+  const last = film.chapters.at(-1)!;
+  await page.goto("/projects/lumen");
+  const video = page.locator(`video[src="${film.src}"]`);
+  const button = page.getByRole("list", { name: "Video chapters" }).getByRole("button", { name: last.title });
+  await button.click();
+  await expect.poll(() => video.evaluate((v: HTMLVideoElement) => v.currentTime), { timeout: 15_000 }).toBeGreaterThanOrEqual(last.at - 0.1);
+  await expect(button).toHaveAttribute("aria-current", "true");
+});
+
+test("no film ends before its last chapter", async ({ page }) => {
+  await page.goto("/");
+  for (const p of projects) {
+    const length = await page.evaluate(
+      (src) =>
+        new Promise<number>((resolve, reject) => {
+          const v = document.createElement("video");
+          v.preload = "metadata";
+          v.onloadedmetadata = () => resolve(v.duration);
+          v.onerror = () => reject(new Error(src));
+          v.src = src;
+        }),
+      p.video.src,
+    );
+    expect(length, p.slug).toBeGreaterThan(p.video.chapters.at(-1)!.at + 3);
+  }
+});

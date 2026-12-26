@@ -28,17 +28,48 @@ const formwalk: Project = {
     poster: "/projects/formwalk/feature-poster.webp",
     width: 1280,
     height: 720,
-    note: "Recorded from the walkthrough. The example home is reconstructed, so some details are estimated.",
+    note: "Recorded from the site and the walkthrough. The example home is reconstructed, so some details are estimated.",
     chapters: [
-      "Open Formwalk: walk through a home from your browser",
-      "Step inside",
-      "Look around each room",
-      "Take the stairs to the lower floor",
-      "Get a feel for the bedroom",
-      "Turn the furniture off",
-      "And see the bare space",
-      "Step out to the terrace",
-      "See the whole home at once",
+      {
+        at: 0,
+        title: "Open the link",
+        shows: [
+          "Formwalk: property, made explorable",
+          "Browse the photos, then step inside",
+        ],
+      },
+      {
+        at: 13.4,
+        title: "Walk around",
+        shows: [
+          "Walk in at eye level",
+          "Look around each room",
+          "Take the stairs down",
+          "See if the bedroom feels right",
+          "Step out onto the terrace",
+        ],
+      },
+      {
+        at: 29.5,
+        title: "Look closer",
+        shows: [
+          "Jump straight to a room",
+          "Take the furniture out",
+          "Turn the whole home around",
+          "Or look at one floor at a time",
+        ],
+      },
+      {
+        at: 51.9,
+        title: "How it works",
+        shows: [
+          "Gather: It starts with floor plans, photos and a few measurements.",
+          "Model: The home is rebuilt to scale in 3D, with estimates marked.",
+          "Light: Daylight is worked out ahead of time, so it runs in a browser.",
+          "Check: Every stage is compared with the photos before it moves on.",
+          "Share: The client gets one private link, to a numbered version.",
+        ],
+      },
     ],
   },
   features: [

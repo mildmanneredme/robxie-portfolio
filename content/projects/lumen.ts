@@ -29,15 +29,48 @@ const lumen: Project = {
     poster: "/projects/lumen/feature-poster.webp",
     width: 1280,
     height: 720,
-    note: "Artwork from the reading room, with no spoilers.",
+    note: "Recorded from the reading room. The text on the page is a stand-in, so there are no spoilers.",
     chapters: [
-      "Open Lumen: a novel in a private reading room",
-      "A city built on secrets",
-      "One man who walked away",
-      "He teaches ethics now",
-      "Until someone starts to shape his story",
-      "The weapon is total transparency",
-      "Read it by invitation",
+      {
+        at: 0,
+        title: "The story",
+        shows: [
+          "Lumen: a novel, and a room to read it in",
+          "One man walked away from Silicon Valley",
+          "Until someone starts to shape his story",
+        ],
+      },
+      {
+        at: 12.2,
+        title: "Read and listen",
+        shows: [
+          "Come in with an access code",
+          "Press play and the words light up",
+          "The painting changes with the scene",
+          "Click any sentence to hear it",
+        ],
+      },
+      {
+        at: 38,
+        title: "Make it yours",
+        shows: [
+          "Move between 89 chapters",
+          "Bigger text, or a different narrator",
+          "Hide the art and just read",
+          "Or take it with you",
+        ],
+      },
+      {
+        at: 61,
+        title: "How it’s made",
+        shows: [
+          "Plan: A living plan and a style guide come first, like a spec for software.",
+          "Draft: Each draft is reviewed and revised, and every version is kept.",
+          "Narrate: AI voices read the book, and each sentence is timed to the sound.",
+          "Paint: Each scene gets a painting, matched to its place in the story.",
+          "Protect: The text and audio stay private and open only with a code.",
+        ],
+      },
     ],
   },
   features: [

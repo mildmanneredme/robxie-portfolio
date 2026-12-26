@@ -28,15 +28,46 @@ const roooby: Project = {
     poster: "/projects/roooby/feature-poster.webp",
     width: 1280,
     height: 720,
-    note: "Recorded from a browser simulator of the round display, not the device itself.",
+    note: "Drawn on a computer by the device’s own display software. There’s no sound, and the battery and Wi-Fi readings are examples.",
     chapters: [
-      "Open Roooby: a pocket voice companion with a face",
-      "Wake it up",
-      "Ask it anything",
-      "It thinks",
-      "It answers out loud",
-      "It reacts to you",
-      "Then it naps",
+      {
+        at: 0,
+        title: "Wake it up",
+        shows: [
+          "Roooby: a pocket voice companion with a face",
+        ],
+      },
+      {
+        at: 3.8,
+        title: "Have a conversation",
+        shows: [
+          "Tap the mic and ask",
+          "It thinks",
+          "It answers out loud",
+          "And reacts to you",
+        ],
+      },
+      {
+        at: 20.5,
+        title: "Look after it",
+        shows: [
+          "Swipe down to check on it",
+          "Charge it up",
+          "It naps between chats",
+          "Turn it off with a wink",
+        ],
+      },
+      {
+        at: 37,
+        title: "How it works",
+        shows: [
+          "Pair: An Android app sets up the Wi-Fi over Bluetooth, once.",
+          "Listen: Your voice streams to a small online service that guards the keys.",
+          "Reply: A live voice model answers, and the sound streams straight back.",
+          "React: The face is drawn on the device, so it moves without waiting.",
+          "Update: New software arrives over Wi-Fi, and only if its signature checks out.",
+        ],
+      },
     ],
   },
   features: [

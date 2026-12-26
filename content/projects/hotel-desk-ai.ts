@@ -30,12 +30,44 @@ const hotelDeskAi: Project = {
     height: 720,
     note: "Recorded from the demo. The hotel and guests are fictional.",
     chapters: [
-      "Open Hotel Desk AI: run a hotel shift from your phone",
-      "Start with what’s urgent",
-      "See what will happen",
-      "Check the evidence",
-      "Swipe right to approve",
-      "Look back at any time",
+      {
+        at: 0,
+        title: "Start the shift",
+        shows: [
+          "Hotel Desk AI: run a hotel shift from your phone.",
+          "See the shift at a glance",
+          "One queue for everything",
+        ],
+      },
+      {
+        at: 16.3,
+        title: "Decide with a swipe",
+        shows: [
+          "Open a suggestion",
+          "Check why",
+          "Swipe right to approve",
+          "Swipe down to change it",
+          "Swipe left to reject",
+        ],
+      },
+      {
+        at: 44,
+        title: "Follow it through",
+        shows: [
+          "Every decision is logged",
+          "When the facts change, it comes back",
+        ],
+      },
+      {
+        at: 57.7,
+        title: "How it works",
+        shows: [
+          "Gather: Messages, room status, reviews and events land in one list.",
+          "Draft: The AI writes the next step and lists the facts behind it.",
+          "Decide: A person approves, rejects or rewrites it. Nothing skips this step.",
+          "Track: It waits on the right team, and reopens if something changes.",
+        ],
+      },
     ],
   },
   features: [
