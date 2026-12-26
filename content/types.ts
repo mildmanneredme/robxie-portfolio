@@ -47,6 +47,8 @@ export type Project = {
   summary: string;
   /** Short status label, e.g. "Live", "Draft 4". */
   status: string;
+  /** A note from Robert, in their own words, one string per paragraph. Never write one on their behalf. */
+  creatorNote?: string[];
   /** Where the project stands today, in a sentence or two. */
   now: string;
   /** Facts shown in the hero strip. */

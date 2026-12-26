@@ -8,6 +8,10 @@ const newme: Project = {
   summary:
     "Answer six quick questions and NewMe builds a weekly training plan around your days and your equipment. It walks you through each exercise, suggests the next weight, and keeps track of meals and strength. There’s no account, and the app doesn’t even ask for internet access.",
   status: "In development",
+  creatorNote: [
+    "The ability to do tracking is great, but what really mattered to me was understanding your progress at a muscle level, and then using that progress to determine what adjustments need to be made.",
+    "The workout plan should fit around your progress, not the other way around.",
+  ],
   now: "Plans, guided workouts, meals and progress all work, and it’s still changing fast. For now it’s a test build, so it isn’t in an app store yet.",
   facts: [
     { label: "Status", value: "Test build · v1.49" },

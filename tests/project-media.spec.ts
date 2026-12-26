@@ -82,3 +82,11 @@ test("no film ends before its last chapter", async ({ page }) => {
     expect(length, p.slug).toBeGreaterThan(p.video.chapters.at(-1)!.at + 3);
   }
 });
+
+for (const p of projects) {
+  test(`${p.slug} shows a note from the creator only when there is one`, async ({ page }) => {
+    await page.goto(`/projects/${p.slug}`);
+    await expect(page.getByRole("heading", { name: "A note from the creator" })).toHaveCount(p.creatorNote ? 1 : 0);
+    for (const para of p.creatorNote ?? []) await expect(page.locator("blockquote")).toContainText(para);
+  });
+}

@@ -8,6 +8,10 @@ const nimblip: Project = {
   summary:
     "My first Android game. You found an AI lab with $45k and one workstation, shape your model, set prices, and compete with rival labs for a growing market, weighing every hire, office move and investor’s strings against your runway.",
   status: "In development",
+  creatorNote: [
+    "I just really enjoy tycoon games, but there’s never been a game that looks at the interesting market that has arisen in the AI industry: model development, model use cases, enterprise versus B2C.",
+    "These just seem like fun little concepts to be putting into a game.",
+  ],
   now: "The game is playable from the first desk to the campus, and it’s being tested privately. Since October it has gained a two-station office radio, sound effects, 14 hairstyles and staff who grow with you.",
   facts: [
     { label: "Status", value: "Private testing · v0.22" },

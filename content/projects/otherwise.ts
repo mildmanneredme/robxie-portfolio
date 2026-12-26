@@ -8,6 +8,10 @@ const otherwise: Project = {
   summary:
     "Take a position on a tricky question and defend it against an AI coach that plays devil’s advocate. After three exchanges you get a score on six thinking skills, one thing you did well, and one thing to try next time.",
   status: "In development",
+  creatorNote: [
+    "As we use AI more and more, I feel what’s actually critical is the ability to make the right decisions: critical thinking, reasoning a decision through logically, making the best decision possible with the data available, and knowing which data should be made available in the first place.",
+    "This is what matters in the age of AI.",
+  ],
   now: "The main loop works from start to finish: take a stand, defend it, get scored. A small private preview is running on Android.",
   facts: [
     { label: "Status", value: "Private preview · v0.5" },

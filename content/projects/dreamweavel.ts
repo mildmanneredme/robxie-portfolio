@@ -23,6 +23,10 @@ const dreamweavel: Project = {
   summary:
     "Parents enter a child’s name, age and interests, add a custom character if they like, and choose an art style. Dreamweavel writes the story, illustrates every page with consistent characters, and narrates it with read-along highlighting that helps kids learn to read.",
   status: "Live",
+  creatorNote: [
+    "It’s about creating that sense of magic and connection between my son and reading, and the association with the words as they’re highlighted and spoken.",
+    "The ability to bring family members and friends into the story as well really does make it an inclusive and fun experience.",
+  ],
   now: "It’s live. Parents who sign in now land on a home page built around their own books, and the library is quicker to recover when something stalls.",
   facts: [
     { label: "Status", value: "Live" },

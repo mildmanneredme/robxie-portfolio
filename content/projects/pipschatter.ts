@@ -8,6 +8,9 @@ const pipschatter: Project = {
   summary:
     "Add your holdings, pick a voice and a delivery time. Every trading day PipsChatter researches what moved your stocks and why, writes a script, voices it, and drops a private episode into your podcast app of choice.",
   status: "Live",
+  creatorNote: [
+    "It’s the concept of taking in a huge amount of information and distilling only what matters, in a bite-sized podcast that I can digest every morning.",
+  ],
   now: "It’s live, with free and paid plans. Recent work has gone into accuracy: how holdings are valued, and which sources each episode draws on.",
   facts: [
     { label: "Status", value: "Live · paid tiers" },
