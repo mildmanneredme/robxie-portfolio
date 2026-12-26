@@ -8,6 +8,7 @@ export default function OtherwisePrivacy() {
   return (
     <StudioPage
       title="Otherwise privacy policy"
+      app="otherwise"
       dated
       intro={
         <p>

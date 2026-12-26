@@ -8,6 +8,7 @@ export default function DeleteOtherwiseAccount() {
   return (
     <StudioPage
       title="Delete your Otherwise account"
+      app="otherwise"
       intro={<p>You can delete your account for the Otherwise app, by {studio.name}, in the app or on the web. It can’t be undone.</p>}
     >
       <h2>In the app</h2>
@@ -19,9 +20,11 @@ export default function DeleteOtherwiseAccount() {
 
       <h2>On the web</h2>
       <p>
-        Use the <a href="https://otherwise-api.hellosoi.com/account.html">Otherwise account deletion form</a>. You need
-        your account code, which is under <strong>Account options</strong> in the app, or the Google account you signed
-        in with.
+        You need your account code, which is under <strong>Account options</strong> in the app, or the Google account
+        you signed in with.
+      </p>
+      <p>
+        <a className="studio-btn" href="https://otherwise-api.hellosoi.com/account.html">Open the deletion form</a>
       </p>
 
       <h2>By email</h2>

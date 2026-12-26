@@ -1,0 +1,230 @@
+/* Mild Mannered Studios brand, from the studio style guide. Applies only while a studio page is
+   open, so the studio looks the same whatever style the rest of the site uses. */
+:root:has(.studio) {
+  --paper: #faf8f4;
+  --paper-2: #f1ede5;
+  --ink: #16140f;
+  --ink-2: #57524a;
+  --line: #16140f1f;
+  --outline: #857d70;
+  --tile: #16140f;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:has(.studio) {
+    --paper: #121110;
+    --paper-2: #1c1a18;
+    --ink: #f2eee6;
+    --ink-2: #a8a197;
+    --line: #f2eee624;
+    --outline: #7d766a;
+    --tile: #28241d;
+    color-scheme: dark;
+  }
+}
+html:has(.studio),
+html:has(.studio) body {
+  background: var(--paper);
+  color: var(--ink);
+}
+/* Studio pages bring their own header and footer. */
+body:has(.studio) > header,
+body:has(.studio) > footer {
+  display: none;
+}
+
+.studio {
+  --serif: var(--font-studio-serif), Georgia, serif;
+  --sans: var(--font-studio-sans), system-ui, sans-serif;
+  max-width: 64rem;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 4vw, 2rem);
+  font: 400 17px/1.6 var(--sans);
+}
+.studio :focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+.studio :is(h1, h2, h3, .lead) {
+  font-family: var(--serif);
+  font-variation-settings: "SOFT" 100, "WONK" 0;
+}
+
+.studio-head,
+.studio-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 24px;
+  padding-block: 16px;
+}
+.studio-foot {
+  margin-top: 80px;
+  border-top: 1px solid var(--line);
+  color: var(--ink-2);
+  font-size: 14px;
+}
+.studio-head nav,
+.studio-foot nav {
+  display: flex;
+  gap: 24px;
+}
+.studio-head a,
+.studio-foot a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.studio-head nav a {
+  font-size: 15px;
+}
+.studio-head nav a:hover,
+.studio-foot a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.studio-page {
+  max-width: 42rem;
+  padding-top: 48px;
+}
+.studio-page h1 {
+  font-size: 48px;
+  line-height: 1.05;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+}
+.studio-page h2 {
+  margin: 48px 0 12px;
+  font-size: 30px;
+  line-height: 1.2;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+}
+.studio-page h3 {
+  margin: 24px 0 4px;
+  font-size: 20px;
+  line-height: 1.35;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.studio-page .lead {
+  margin: 16px 0 32px;
+  color: var(--ink-2);
+  font-size: 24px;
+  line-height: 1.4;
+}
+.studio-page .dated {
+  margin: 12px 0 0;
+  color: var(--ink-2);
+  font-size: 14px;
+}
+.studio-page p {
+  margin-bottom: 12px;
+}
+.studio-page strong {
+  font-weight: 600;
+}
+.studio-page :is(ul, ol) {
+  margin-bottom: 12px;
+  padding-left: 1.4em;
+}
+.studio-page ul {
+  list-style: disc;
+}
+.studio-page ol {
+  list-style: decimal;
+}
+.studio-page li {
+  margin-bottom: 6px;
+}
+.studio-page a:not(.studio-btn) {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+.studio-apps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: 16px;
+}
+.studio-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 24px;
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.studio-card h2 {
+  font-size: 26px;
+  line-height: 1.2;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+}
+.studio-card p {
+  color: var(--ink-2);
+  font-size: 16px;
+}
+.studio-card .actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+.studio-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 20px;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper);
+  font: 500 15px/1.35 var(--sans);
+}
+.studio-btn:hover {
+  opacity: 0.9;
+}
+.studio-btn.quiet {
+  border-color: var(--outline);
+  background: none;
+  color: var(--ink);
+}
+.studio-btn.quiet:hover {
+  opacity: 1;
+  background: var(--paper);
+}
+
+.studio-sign {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 48px;
+  color: var(--ink-2);
+  font-size: 14px;
+}
+.studio-sign b {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+@media (max-width: 480px) {
+  .studio-page {
+    padding-top: 32px;
+  }
+  .studio-page h1 {
+    font-size: 40px;
+  }
+  .studio-page .lead {
+    font-size: 20px;
+  }
+}

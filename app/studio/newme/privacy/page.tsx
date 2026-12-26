@@ -7,6 +7,7 @@ export default function NewMePrivacy() {
   return (
     <StudioPage
       title="NewMe privacy policy"
+      app="newme"
       dated
       intro={
         <p>

@@ -11,6 +11,8 @@ export type StudioApp = {
   slug: string;
   name: string;
   pitch: string;
+  /** Hat colour of the app's mark, from the studio style guide. */
+  hat: string;
   /** Pages under /studio/<slug>/, in the order they are listed. */
   pages: { path: string; label: string }[];
 };
@@ -21,12 +23,14 @@ export const studioApps: StudioApp[] = [
     slug: "newme",
     name: "NewMe",
     pitch: "A private workout and meal companion that keeps your training on your phone.",
+    hat: "#ec8a68",
     pages: [{ path: "privacy", label: "Privacy policy" }],
   },
   {
     slug: "otherwise",
     name: "Otherwise",
     pitch: "A gym for your thinking. Take a position, spar with an AI coach and get scored on how you think.",
+    hat: "#9cbf5a",
     pages: [
       { path: "privacy", label: "Privacy policy" },
       { path: "delete-account", label: "Delete your account" },
