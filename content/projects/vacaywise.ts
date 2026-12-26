@@ -4,7 +4,7 @@ const vacaywise: Project = {
   slug: "vacaywise",
   name: "VacayWise",
   group: "dev",
-  pitch: "An AI travel adviser that works for you, not the hotels.",
+  pitch: "An AI travel adviser that helps travellers and hotels understand each other.",
   summary:
     "Describe your Phuket trip in plain words and VacayWise asks a couple of useful questions, then recommends one stay with its reasons, the catches and ideas for each day. It is free to use and needs no sign-up.",
   status: "Pilot test",
