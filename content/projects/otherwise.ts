@@ -8,6 +8,10 @@ const otherwise: Project = {
   summary:
     "Take a position on a tricky question and defend it against an AI coach that plays devil’s advocate. After three exchanges you get a score on six thinking skills, one thing you did well, and one thing to try next time.",
   status: "In development",
+  creatorNote: [
+    "As we use AI more and more, I feel what’s actually critical is the ability to make the right decisions: critical thinking, reasoning a decision through logically, making the best decision possible with the data available, and knowing which data should be made available in the first place.",
+    "This is what matters in the age of AI.",
+  ],
   now: "The main loop works from start to finish: take a stand, defend it, get scored. A small private preview is running on Android.",
   facts: [
     { label: "Status", value: "Private preview · v0.5" },
@@ -30,13 +34,46 @@ const otherwise: Project = {
     height: 720,
     note: "Recorded from the app with sample answers and scores.",
     chapters: [
-      "Open Otherwise: a gym for your thinking",
-      "Take a stand",
-      "Defend it",
-      "Get your score",
-      "See what to work on",
-      "Watch yourself improve",
-      "Learn between spars",
+      {
+        at: 0,
+        title: "Take a stand",
+        shows: [
+          "Otherwise: a gym for your thinking.",
+          "Pick your opponent",
+          "Choose a question",
+          "Take a stand",
+        ],
+      },
+      {
+        at: 21.1,
+        title: "Defend it",
+        shows: [
+          "The coach finds the weak spot",
+          "Answer, and it digs deeper",
+          "Three rounds in all",
+          "Say where you land",
+        ],
+      },
+      {
+        at: 44.6,
+        title: "Get better",
+        shows: [
+          "Get your score",
+          "Know what to try next",
+          "Watch yourself improve",
+          "Learn between spars",
+        ],
+      },
+      {
+        at: 68.2,
+        title: "How it works",
+        shows: [
+          "Stand: Your position and your confidence are the starting point.",
+          "Spar: An AI coach looks for the weakest link and presses on it.",
+          "Land: You revise your view, and how sure you are of it.",
+          "Score: The reply follows a strict format, so every score adds up.",
+        ],
+      },
     ],
   },
   features: [

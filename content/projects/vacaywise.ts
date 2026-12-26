@@ -4,10 +4,14 @@ const vacaywise: Project = {
   slug: "vacaywise",
   name: "VacayWise",
   group: "dev",
-  pitch: "An AI travel adviser that works for you, not the hotels.",
+  pitch: "An AI travel adviser that helps travellers and hotels understand each other.",
   summary:
     "Describe your Phuket trip in plain words and VacayWise asks a couple of useful questions, then recommends one stay with its reasons, the catches and ideas for each day. It is free to use and needs no sign-up.",
   status: "Pilot test",
+  creatorNote: [
+    "VacayWise is really about exploring a true agent-to-agent marketplace for travel. Lots of interesting opportunities can be created through real-time agentic conversations between two agents, each representing a different side.",
+    "There’s also a much more comprehensive and meaningful feedback loop, to hotel providers as well as to customers themselves, on what is available, with proprietary information that can be gathered over time based on requests from users.",
+  ],
   now: "It’s in a pilot test with Phuket as the first destination. The site is open and free to try.",
   facts: [
     { label: "Status", value: "Pilot test · Phuket first" },
@@ -30,14 +34,46 @@ const vacaywise: Project = {
     height: 720,
     note: "Recorded from the app with an example trip, scripted replies and made-up hotels.",
     chapters: [
-      "Open VacayWise: an AI travel adviser for Phuket",
-      "Describe your trip in plain words",
-      "It compares places that could fit",
-      "It asks what it needs to know",
-      "You get one clear pick",
-      "With its reasons, and what to watch for",
-      "And ideas for each day",
-      "Or start from a feeling",
+      {
+        at: 0,
+        title: "Start planning",
+        shows: [
+          "VacayWise: an AI travel adviser for Phuket",
+          "Say who’s coming along",
+          "One conversation, one stay that fits",
+          "Not sure yet? Start with a feeling",
+        ],
+      },
+      {
+        at: 19.1,
+        title: "Talk to the adviser",
+        shows: [
+          "Describe your trip in plain words",
+          "It asks only what it needs to know",
+        ],
+      },
+      {
+        at: 32.2,
+        title: "See your trip",
+        shows: [
+          "Then it gives you one clear pick",
+          "With its reasons, and what to watch for",
+          "See what else came close",
+          "And get ideas for each day",
+          "Change the details whenever you like",
+        ],
+      },
+      {
+        at: 50.7,
+        title: "How it works",
+        shows: [
+          "Listen: It turns your message into a trip: who, when and what matters.",
+          "Narrow: Each answer shrinks the shortlist, and it explains the trade-offs.",
+          "Check: Claims about a hotel are checked against what the hotel publishes.",
+          "Explain: You get the reasons, the catches and a day-by-day plan.",
+          "Every step is explained on the site",
+        ],
+      },
     ],
   },
   features: [

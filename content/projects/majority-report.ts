@@ -30,14 +30,45 @@ const majorityReport: Project = {
     height: 720,
     note: "Recorded in the real app with made-up numbers, so the rankings don’t say anything about the actual cities.",
     chapters: [
-      "Open Majority Report: a data set you can walk around in",
-      "Not sure what you want from a city?",
-      "Answer a few either-or questions",
-      "Or pick a priority, and the world rearranges",
-      "Fly in closer",
-      "Line every city up as one street",
-      "Watch the towers become a chart",
-      "Open one city and compare it with another",
+      {
+        at: 0,
+        title: "Say what matters",
+        shows: [
+          "Majority Report: a data set you can walk around in",
+          "Answer a few either-or questions",
+          "Or pick a priority, and watch it rearrange",
+          "Turn any single measure up or down",
+        ],
+      },
+      {
+        at: 24.7,
+        title: "See it three ways",
+        shows: [
+          "Fly in on one region",
+          "Line every city up as one street",
+          "Watch the towers become a chart",
+          "Swap what the chart compares",
+        ],
+      },
+      {
+        at: 43.7,
+        title: "Dig into one city",
+        shows: [
+          "Open a city to see why it ranks there",
+          "Put it next to another",
+          "Send someone your exact view",
+        ],
+      },
+      {
+        at: 59.7,
+        title: "How it works",
+        shows: [
+          "Score: Each city gets a score out of 100 on fifteen measures.",
+          "Weigh: Your answers set how much each measure counts.",
+          "Stack: The weighted scores stack into a tower, coloured by theme.",
+          "Move: The same towers fly between views, so you never lose your place.",
+        ],
+      },
     ],
   },
   features: [

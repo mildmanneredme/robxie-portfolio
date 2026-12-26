@@ -23,8 +23,16 @@ export type FeatureVideo = {
   height: number;
   /** How it was recorded, in plain words, e.g. that the data is made up. */
   note: string;
-  /** What happens on screen, in order. The text version of the film. */
-  chapters: string[];
+  /** The film's sections, in order. Visitors can jump to one, and `shows` is the text version. */
+  chapters: VideoChapter[];
+};
+
+export type VideoChapter = {
+  /** Start time in seconds. */
+  at: number;
+  title: string;
+  /** What happens on screen, one line per scene. */
+  shows: string[];
 };
 
 export type Group = "live" | "dev" | "writing";
@@ -39,6 +47,8 @@ export type Project = {
   summary: string;
   /** Short status label, e.g. "Live", "Draft 4". */
   status: string;
+  /** A note from Robert, in their own words, one string per paragraph. Never write one on their behalf. */
+  creatorNote?: string[];
   /** Where the project stands today, in a sentence or two. */
   now: string;
   /** Facts shown in the hero strip. */

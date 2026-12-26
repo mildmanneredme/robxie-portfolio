@@ -8,6 +8,9 @@ const lumen: Project = {
   summary:
     "Adrian Marsh helped build Silicon Valley, then walked away to teach ethics. When his name surfaces in a conspiracy he knows nothing about, he is pulled into a covert network of specialists (Tallinn, Berlin, Geneva, Reykjavik, Davos, Washington) building a single weapon: total, irreversible transparency. Hunting them are a council of billionaires and a meticulous contract killer.",
   status: "Private reading room",
+  creatorNote: [
+    "Lumen is a project I’ve been working on for many years, but I never had the opportunity to really bring it to life until I was able to use AI to help with planning the story, generating the concepts, and then eventually implementing them.",
+  ],
   now: "The latest full draft is about 138,000 words. Invited readers can read or listen in a private reading room.",
   facts: [
     { label: "Access", value: "Reading room · access code required" },
@@ -29,15 +32,48 @@ const lumen: Project = {
     poster: "/projects/lumen/feature-poster.webp",
     width: 1280,
     height: 720,
-    note: "Artwork from the reading room, with no spoilers.",
+    note: "Recorded from the reading room. The text on the page is a stand-in, so there are no spoilers.",
     chapters: [
-      "Open Lumen: a novel in a private reading room",
-      "A city built on secrets",
-      "One man who walked away",
-      "He teaches ethics now",
-      "Until someone starts to shape his story",
-      "The weapon is total transparency",
-      "Read it by invitation",
+      {
+        at: 0,
+        title: "The story",
+        shows: [
+          "Lumen: a novel, and a room to read it in",
+          "One man walked away from Silicon Valley",
+          "Until someone starts to shape his story",
+        ],
+      },
+      {
+        at: 12.2,
+        title: "Read and listen",
+        shows: [
+          "Come in with an access code",
+          "Press play and the words light up",
+          "The painting changes with the scene",
+          "Click any sentence to hear it",
+        ],
+      },
+      {
+        at: 38,
+        title: "Make it yours",
+        shows: [
+          "Move between 89 chapters",
+          "Bigger text, or a different narrator",
+          "Hide the art and just read",
+          "Or take it with you",
+        ],
+      },
+      {
+        at: 61,
+        title: "How it’s made",
+        shows: [
+          "Plan: A living plan and a style guide come first, like a spec for software.",
+          "Draft: Each draft is reviewed and revised, and every version is kept.",
+          "Narrate: AI voices read the book, and each sentence is timed to the sound.",
+          "Paint: Each scene gets a painting, matched to its place in the story.",
+          "Protect: The text and audio stay private and open only with a code.",
+        ],
+      },
     ],
   },
   features: [

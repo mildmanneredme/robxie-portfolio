@@ -8,6 +8,10 @@ const nimblip: Project = {
   summary:
     "My first Android game. You found an AI lab with $45k and one workstation, shape your model, set prices, and compete with rival labs for a growing market, weighing every hire, office move and investor’s strings against your runway.",
   status: "In development",
+  creatorNote: [
+    "I just really enjoy tycoon games, but there’s never been a game that looks at the interesting market that has arisen in the AI industry: model development, model use cases, enterprise versus B2C.",
+    "These just seem like fun little concepts to be putting into a game.",
+  ],
   now: "The game is playable from the first desk to the campus, and it’s being tested privately. Since October it has gained a two-station office radio, sound effects, 14 hairstyles and staff who grow with you.",
   facts: [
     { label: "Status", value: "Private testing · v0.22" },
@@ -31,13 +35,55 @@ const nimblip: Project = {
     height: 720,
     note: "Captured in the game.",
     chapters: [
-      "Open NimBlip: a cozy tycoon game about running an AI startup",
-      "Build your own AI lab",
-      "Research a better model",
-      "Set your offer and find your market",
-      "Make room for the team",
-      "Raise funding and plan your runway",
-      "Grow from one desk to a campus",
+      {
+        at: 0,
+        title: "Start small",
+        shows: [
+          "NimBlip: a cozy game about running an AI startup",
+          "You begin with one desk and big ideas",
+          "Set how tough the business will be",
+        ],
+      },
+      {
+        at: 13,
+        title: "Build the business",
+        shows: [
+          "Hire researchers, engineers and sales",
+          "Pick what your AI should get better at",
+          "Set a price, a free trial and a plan",
+          "See where customers come and go",
+          "Furnish the office and watch them settle in",
+        ],
+      },
+      {
+        at: 36,
+        title: "Handle surprises",
+        shows: [
+          "Three rivals want the same customers",
+          "Then the market shifts",
+          "Read what changed, and why",
+        ],
+      },
+      {
+        at: 50.2,
+        title: "Grow",
+        shows: [
+          "Raise money, with strings attached",
+          "Move into bigger offices",
+          "Until one desk becomes a campus",
+        ],
+      },
+      {
+        at: 63.6,
+        title: "How it works",
+        shows: [
+          "Simulate: A day-by-day model of customers, rivals, staff and cash runs underneath.",
+          "Compete: Rival labs plan, research and launch their own models.",
+          "Draw: The office is live 3D, so every hire walks in and takes a desk.",
+          "Make: Characters start as concept art, become 3D models, then get tidied by hand.",
+          "Test: Automated players run whole companies to check the balance.",
+        ],
+      },
     ],
   },
   features: [

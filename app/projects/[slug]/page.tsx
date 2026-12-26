@@ -87,6 +87,23 @@ export default async function ProjectPage({ params }: Props) {
         ))}
       </dl>
 
+      {p.creatorNote && (
+        <Section title="A note from the creator">
+          <figure>
+            <blockquote className="space-y-5 text-[clamp(1.25rem,1.8vw,1.5rem)] leading-[1.5] tracking-[-0.01em]">
+              {p.creatorNote.map((para, n) => (
+                <p key={para}>
+                  {n === 0 && "“"}
+                  {para}
+                  {n === p.creatorNote!.length - 1 && "”"}
+                </p>
+              ))}
+            </blockquote>
+            <figcaption className="mt-6 text-ink-2">Robert Xie</figcaption>
+          </figure>
+        </Section>
+      )}
+
       <Section title={isBook ? "The story" : "What it does"}>
         <p className="text-[clamp(1.25rem,1.8vw,1.5rem)] leading-[1.5] tracking-[-0.01em]">{p.summary}</p>
         {p.audio?.map((a) => (
