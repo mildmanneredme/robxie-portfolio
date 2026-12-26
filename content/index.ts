@@ -1,13 +1,37 @@
 import type { Group, Project } from "./types";
+import santaLine from "./projects/santa-line.ts";
+import formwalk from "./projects/formwalk.ts";
+import vacaywise from "./projects/vacaywise.ts";
 import pipschatter from "./projects/pipschatter.ts";
 import dreamweavel from "./projects/dreamweavel.ts";
 import heardvine from "./projects/heardvine.ts";
 import hellosoi from "./projects/hellosoi.ts";
+import otherwise from "./projects/otherwise.ts";
+import hostfall from "./projects/hostfall.ts";
+import roooby from "./projects/roooby.ts";
+import groovessa from "./projects/groovessa.ts";
+import hotelDeskAi from "./projects/hotel-desk-ai.ts";
 import nimblip from "./projects/nimblip.ts";
 import nightingale from "./projects/nightingale.ts";
 import lumen from "./projects/lumen.ts";
 
-export const projects: Project[] = [pipschatter, dreamweavel, heardvine, hellosoi, nimblip, nightingale, lumen];
+export const projects: Project[] = [
+  santaLine,
+  dreamweavel,
+  formwalk,
+  pipschatter,
+  vacaywise,
+  heardvine,
+  hellosoi,
+  otherwise,
+  nimblip,
+  hostfall,
+  roooby,
+  nightingale,
+  hotelDeskAi,
+  groovessa,
+  lumen,
+];
 
 export const groups: { id: Group; title: string; blurb: string }[] = [
   { id: "live", title: "Live products", blurb: "Shipped and in people’s hands." },
@@ -21,6 +45,6 @@ export const site = {
   name: "Robert Xie",
   title: "Robert Xie — AI products, from idea to launch",
   description:
-    "A showcase of what Robert Xie is building: AI-powered products, a game and a novel, taken from idea to launch.",
+    "A showcase of what Robert Xie is building: AI-powered products, games and a novel, taken from idea to launch.",
   github: "https://github.com/mildmanneredme",
 };

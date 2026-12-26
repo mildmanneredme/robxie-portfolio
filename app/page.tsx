@@ -17,8 +17,8 @@ export default function Home() {
           I build AI products, from idea&nbsp;to&nbsp;launch.
         </h1>
         <p className="mt-8 max-w-2xl text-lg text-ink-2">
-          Podcasts written for one listener. Picture books starring your child. A newsroom that only listens.
-          Here are the things I’ve been making, with a look at how each one works.
+          A phone call from Santa. Picture books starring your child. Homes you can walk through from a browser.
+          Here are the things I’ve been making, each with a short video of it at work.
         </p>
       </section>
 

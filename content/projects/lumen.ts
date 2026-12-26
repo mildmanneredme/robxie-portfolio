@@ -23,6 +23,21 @@ const lumen: Project = {
     height: 1536,
   },
   loop: { src: "/projects/lumen/loop.mp4", poster: "/projects/lumen/art.webp" },
+  video: {
+    src: "/projects/lumen/feature.mp4",
+    poster: "/projects/lumen/feature-poster.webp",
+    width: 1280,
+    height: 720,
+    note: "Artwork from the reading room, with no spoilers.",
+    chapters: [
+      "A city built on secrets",
+      "One man who walked away",
+      "He teaches ethics now",
+      "Who shapes whom?",
+      "Total, irreversible light",
+      "The cover",
+    ],
+  },
   features: [
     "Democracy versus oligarchy",
     "Technology as both oppressor and liberator",

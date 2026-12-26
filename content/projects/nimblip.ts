@@ -23,6 +23,21 @@ const nimblip: Project = {
     height: 941,
   },
   loop: { src: "/projects/nimblip/gameplay.mp4", poster: "/projects/nimblip/gameplay-poster.webp", fit: "contain" },
+  video: {
+    src: "/projects/nimblip/gameplay.mp4",
+    poster: "/projects/nimblip/gameplay-poster.webp",
+    width: 1280,
+    height: 720,
+    note: "Captured in the game.",
+    chapters: [
+      "Build your own AI lab",
+      "Research a better model",
+      "Set your offer and find your market",
+      "Make room for the team",
+      "Raise funding and plan your runway",
+      "Grow from one desk to a campus",
+    ],
+  },
   features: [
     "Research across four model attributes: Capability, Speed, Reliability and Efficiency",
     "Four customer segments, and three rival labs with their own strategy AI",

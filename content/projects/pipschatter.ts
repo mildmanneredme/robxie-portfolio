@@ -23,6 +23,21 @@ const pipschatter: Project = {
     height: 900,
   },
   loop: { src: "/projects/pipschatter/loop.mp4", poster: "/projects/pipschatter/poster.webp" },
+  video: {
+    src: "/projects/pipschatter/feature.mp4",
+    poster: "/projects/pipschatter/feature-poster.webp",
+    width: 1280,
+    height: 720,
+    note: "Recorded from the public website.",
+    chapters: [
+      "A private podcast about your holdings",
+      "It starts from the stocks you own",
+      "It explains why each one moved",
+      "It reads the news to you every trading day",
+      "The feed is yours alone",
+      "It’s ready before your morning walk",
+    ],
+  },
   features: [
     "Daily briefings built only from your holdings and watchlists, scheduled in your timezone",
     "Explains why each position moved: earnings, guidance, sector shifts, filings, insider trades",

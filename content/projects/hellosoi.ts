@@ -30,6 +30,19 @@ const hellosoi: Project = {
     width: 1440,
     height: 900,
   },
+  video: {
+    src: "/projects/hellosoi/feature.mp4",
+    poster: "/projects/hellosoi/feature-poster.webp",
+    width: 1280,
+    height: 720,
+    note: "Recorded from the site. The restaurants are illustrative concepts.",
+    chapters: [
+      "A website as good as the food",
+      "One menu in Mandarin, Hindi, Spanish and more",
+      "Each restaurant gets its own look",
+      "No two sites alike",
+    ],
+  },
   features: [
     "Menus and booking flows with English/Thai switching and right-to-left support",
     "Six concept restaurants, each with a different layout: side menus, floating nav, paint-splat boards",

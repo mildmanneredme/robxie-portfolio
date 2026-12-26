@@ -38,6 +38,20 @@ const dreamweavel: Project = {
     height: 1200,
   },
   loop: { src: "/projects/dreamweavel/loop.mp4", poster: "/projects/dreamweavel/book-4.webp" },
+  video: {
+    src: "/projects/dreamweavel/feature.mp4",
+    poster: "/projects/dreamweavel/feature-poster.webp",
+    width: 1280,
+    height: 720,
+    note: "Recorded from the app with a sample child and sample books.",
+    chapters: [
+      "Choose who the story is about",
+      "Type an idea, however silly",
+      "Pick an art style",
+      "Every page is written and painted for them",
+      "Books from a pop-up palace to a day made of clay",
+    ],
+  },
   features: [
     "Personalised stories with a character creator and photo upload (moderated)",
     "Consistent characters on every page, from cover to back cover",

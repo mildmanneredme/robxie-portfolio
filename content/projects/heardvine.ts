@@ -22,6 +22,21 @@ const heardvine: Project = {
     width: 1440,
     height: 900,
   },
+  video: {
+    src: "/projects/heardvine/feature.mp4",
+    poster: "/projects/heardvine/feature-poster.webp",
+    width: 1280,
+    height: 720,
+    note: "Recorded from the site with a demo edition. The shows, people and quotes are made up.",
+    chapters: [
+      "A front page built from podcasts",
+      "Play the quote behind the headline",
+      "Sections for finance, travel, tech and AI",
+      "Every story shows who said it, and when",
+      "Browse every show it listens to",
+      "Follow the ones you like",
+    ],
+  },
   features: [
     "A daily front page, fully automated with no human approval step",
     "Punchy but strictly factual headlines, each backed by an attributed quote",

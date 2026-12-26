@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BookCover } from "@/components/BookCover";
-import { LoopVideo } from "@/components/LoopVideo";
+import { FeatureVideo } from "@/components/FeatureVideo";
 import { Reveal } from "@/components/Reveal";
 import { getProject, projects } from "@/content";
 import type { Media } from "@/content/types";
@@ -77,17 +77,9 @@ export default async function ProjectPage({ params }: Props) {
         </dl>
       </header>
 
-      {!isBook && (
-        <div className="wrap mt-10">
-          <div
-            className="relative overflow-hidden rounded-2xl bg-paper-2 ring-1 ring-line"
-            style={{ aspectRatio: `${p.cover.width} / ${p.cover.height}` }}
-          >
-            <Image src={p.cover.src} alt={p.cover.alt} fill priority sizes="(min-width: 1216px) 1152px, 100vw" className="object-cover" />
-            {p.loop && <LoopVideo loop={p.loop} className="absolute inset-0 h-full w-full object-cover" />}
-          </div>
-        </div>
-      )}
+      <div className="wrap mt-10">
+        <FeatureVideo video={p.video} name={p.name} />
+      </div>
 
       {/* What it does */}
       <Section title={isBook ? "The story" : "What it does"}>

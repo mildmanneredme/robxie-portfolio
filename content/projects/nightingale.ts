@@ -22,6 +22,22 @@ const nightingale: Project = {
     width: 1536,
     height: 1024,
   },
+  video: {
+    src: "/projects/nightingale/feature.mp4",
+    poster: "/projects/nightingale/feature-poster.webp",
+    width: 1280,
+    height: 720,
+    note: "Made from interface designs. The patients and doctors are fictional.",
+    chapters: [
+      "Start a consultation from home",
+      "Talk it through with an AI intake agent",
+      "Add a photo if it helps",
+      "A doctor picks it up from the queue",
+      "They read the summary and the full chat",
+      "They change anything that isn’t right",
+      "Only then does the patient get advice",
+    ],
+  },
   features: [
     "An AI voice and video intake, with photo upload where it helps",
     "An auto-generated clinical summary and draft plan for the doctor",

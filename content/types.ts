@@ -13,6 +13,18 @@ export type Loop = {
   fit?: "cover" | "contain";
 };
 
+/** Captioned walkthrough of the product, shown at the top of its project page. */
+export type FeatureVideo = {
+  src: string;
+  poster: string;
+  width: number;
+  height: number;
+  /** How it was recorded, in plain words, e.g. that the data is made up. */
+  note: string;
+  /** What happens on screen, in order. The text version of the film. */
+  chapters: string[];
+};
+
 export type Group = "live" | "dev" | "writing";
 
 export type Project = {
@@ -34,6 +46,7 @@ export type Project = {
   onAccent: string;
   cover: Media;
   loop?: Loop;
+  video: FeatureVideo;
   features: string[];
   stack: string[];
   pipeline?: { step: string; detail: string }[];
