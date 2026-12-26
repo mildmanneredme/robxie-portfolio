@@ -3,14 +3,14 @@ import type { Project } from "../types";
 const vacaywise: Project = {
   slug: "vacaywise",
   name: "VacayWise",
-  group: "live",
+  group: "dev",
   pitch: "An AI travel adviser that works for you, not the hotels.",
   summary:
     "Describe your Phuket trip in plain words and VacayWise asks a couple of useful questions, then recommends one stay with its reasons, the catches and ideas for each day. It is free to use and needs no sign-up.",
-  status: "Live",
-  now: "It’s open to anyone planning a trip to Phuket, for free. Other destinations will have to wait.",
+  status: "Pilot test",
+  now: "It’s in a pilot test with Phuket as the first destination. The site is open and free to try.",
   facts: [
-    { label: "Status", value: "Live · Phuket first" },
+    { label: "Status", value: "Pilot test · Phuket first" },
     { label: "Type", value: "AI travel adviser" },
     { label: "Made for", value: "Travellers in Australia" },
   ],
