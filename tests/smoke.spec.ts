@@ -1,7 +1,8 @@
 import { expect, test } from "@playwright/test";
 import { projects } from "../content/index.ts";
+import { studio, studioRoutes } from "../content/studio.ts";
 
-const routes = ["/", ...projects.map((p) => `/projects/${p.slug}`)];
+const routes = ["/", ...projects.map((p) => `/projects/${p.slug}`), ...studioRoutes];
 
 for (const route of routes) {
   test(`${route} renders cleanly`, async ({ page }) => {
@@ -35,3 +36,19 @@ test("unknown project is a 404", async ({ page }) => {
   const res = await page.goto("/projects/nope");
   expect(res?.status()).toBe(404);
 });
+
+for (const route of studioRoutes) {
+  test(`${route} names the studio, shows the contact email and has working links`, async ({ page, request }) => {
+    await page.goto(route);
+    await expect(page).toHaveTitle(new RegExp(studio.name));
+    await expect(page.locator("main")).toContainText(studio.name);
+    await expect(page.locator(`main a[href^="mailto:${studio.email}"]`).first()).toBeVisible();
+    const links = await page.$$eval("main a[href^='/']", (as) => as.map((a) => a.getAttribute("href")!));
+    for (const href of new Set(links)) {
+      const [path, id] = href.split("#");
+      const res = await request.get(path);
+      expect(res.status(), href).toBe(200);
+      if (id) expect(await res.text(), href).toContain(`id="${id}"`);
+    }
+  });
+}

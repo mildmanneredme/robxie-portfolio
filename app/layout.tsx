@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Fraunces, Inter, JetBrains_Mono } from "next/font/google";
 import Link from "next/link";
 import { site } from "@/content";
+import { studio } from "@/content/studio";
 import "./globals.css";
 
 const fraunces = Fraunces({ subsets: ["latin"], variable: "--font-fraunces", axes: ["opsz", "SOFT"] });
@@ -39,6 +40,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main>{children}</main>
         <footer className="wrap mt-32 flex flex-col gap-2 border-t border-line py-10 text-sm text-ink-2 sm:flex-row sm:justify-between">
           <span>© {new Date().getFullYear()} Robert Xie</span>
+          <Link href="/studio" className="hover:text-ink">{studio.name}: app privacy and support</Link>
           <a href={site.github} className="hover:text-ink">GitHub ↗</a>
         </footer>
       </body>
