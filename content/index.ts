@@ -7,6 +7,7 @@ import dreamweavel from "./projects/dreamweavel.ts";
 import heardvine from "./projects/heardvine.ts";
 import hellosoi from "./projects/hellosoi.ts";
 import otherwise from "./projects/otherwise.ts";
+import newme from "./projects/newme.ts";
 import hostfall from "./projects/hostfall.ts";
 import roooby from "./projects/roooby.ts";
 import groovessa from "./projects/groovessa.ts";
@@ -24,6 +25,7 @@ export const projects: Project[] = [
   heardvine,
   hellosoi,
   otherwise,
+  newme,
   nimblip,
   hostfall,
   roooby,
