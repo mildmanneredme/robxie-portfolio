@@ -3,18 +3,18 @@ import type { Project } from "../types";
 const heardvine: Project = {
   slug: "heardvine",
   name: "Heardvine",
-  group: "live",
+  group: "paused",
   pitch: "The news, as heard on podcasts. Every headline is playable evidence.",
   summary:
-    "A fully automated news site whose only sources are podcasts. Each day it listens to finance, travel, tech and AI shows, pulls out what’s newsworthy, and publishes a front page where every headline links to the exact moment it was said.",
-  status: "Live",
+    "A fully automated news site whose only sources are podcasts. Each day it runs, it listens to finance, travel, tech and AI shows, pulls out what’s newsworthy, and publishes a front page where every headline links to the exact moment it was said.",
+  status: "Paused",
   creatorNote: [
     "Heardvine was about trying to generate a dedicated news page from the flow of information that comes via podcasts.",
     "So many people across the world now get most of their information from podcasts, and it’s quite easy to generate the themes that will be most relevant to the people listening, so they know when to dive deeper by listening in.",
   ],
-  now: "The site is online, with more than 50 past editions to read. The show list has grown to over 125 and there’s a new Travel section. New editions have been less regular since the daily run moved to a new scheduler in October.",
+  now: "Heardvine is paused for now. The site is still online, with more than 50 past editions to read.",
   facts: [
-    { label: "Status", value: "Live" },
+    { label: "Status", value: "Paused" },
     { label: "Type", value: "Automated publication" },
     { label: "Sources", value: "125+ podcasts" },
   ],
@@ -96,7 +96,6 @@ const heardvine: Project = {
     "Each episode commits independently, so one bad transcript never sinks the day’s edition.",
     "Output health is monitored separately from process exit codes.",
   ],
-  next: ["Getting back to a new edition every day", "Smaller, cheaper audio processing", "More categories"],
   gallery: [
     { src: "/projects/heardvine/site-mobile.webp", alt: "Heardvine front page on a phone", width: 600, height: 1298, caption: "Mobile front page" },
   ],

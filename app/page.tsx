@@ -47,6 +47,7 @@ export default function Home() {
 
         <Group {...groups[0]} items={inGroup("live")} />
         <Group {...groups[1]} items={inGroup("dev")} />
+        <Group {...groups[2]} items={inGroup("paused")} />
       </section>
 
       <section id="writing" className="wrap scroll-mt-8 pt-24">
