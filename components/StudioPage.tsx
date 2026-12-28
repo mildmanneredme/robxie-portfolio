@@ -3,10 +3,10 @@ import { StudioMark } from "@/components/StudioMark";
 import { studio, studioApps } from "@/content/studio";
 
 /** A studio text page. The look is in app/studio/studio.css. Pass `app` to end with that app's sign-off. */
-export function StudioPage({ title, intro, dated, app, children }: {
+export function StudioPage({ title, intro, updated, app, children }: {
   title: string;
   intro: React.ReactNode;
-  dated?: boolean;
+  updated?: string;
   app?: string;
   children: React.ReactNode;
 }) {
@@ -14,7 +14,7 @@ export function StudioPage({ title, intro, dated, app, children }: {
   return (
     <article className="studio-page">
       <h1>{title}</h1>
-      {dated && <p className="dated">Last updated {studio.policyDate}</p>}
+      {updated && <p className="dated">Last updated {updated}</p>}
       <div className="lead">{intro}</div>
       {children}
       {signed && (

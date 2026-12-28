@@ -1,124 +1,180 @@
 import { Email, StudioPage, studioMeta } from "@/components/StudioPage";
 import { studio } from "@/content/studio";
 
-export const metadata = studioMeta("NewMe privacy policy", "What the NewMe app does with your information.");
+/** NewMe's settings, App Store Connect and Play Console link to this address, so it must not move. */
+const UPDATED = "28 December 2026";
+
+export const metadata = studioMeta(
+  "NewMe privacy policy",
+  "What NewMe keeps on your phone, what it reads from Apple Health and Health Connect, and how to delete it.",
+);
 
 export default function NewMePrivacy() {
   return (
     <StudioPage
       title="NewMe privacy policy"
       app="newme"
-      dated
+      updated={UPDATED}
       intro={
         <p>
-          NewMe keeps your workouts, meals and health information on your phone. It has no account, no ads and no
-          analytics, and it never sends your information to us.
+          NewMe keeps your training, meals and health information on your own device. I don’t receive any of it from the
+          app.
         </p>
       }
     >
-      <p>
-        This policy covers the NewMe apps for Android, Wear OS watches and iPhone. NewMe is published by{" "}
-        {studio.name}, the app studio of {studio.owner} (“we”). Contact: <Email subject="NewMe privacy" />.
-      </p>
+      <Section title="The short version">
+        <List
+          items={[
+            "NewMe has no account and no server, and it never connects to the internet.",
+            "It has no ads, analytics or tracking.",
+            "Your information leaves the app only when you export, share or back it up, or when you turn on sharing with Apple Health or Health Connect.",
+            "Deleting the app deletes what it stored on that device.",
+          ]}
+        />
+      </Section>
 
-      <h2>What you put in the app</h2>
-      <p>NewMe stores what you enter or import so it can show your plan and progress:</p>
-      <ul>
-        <li>workouts, sets, weights and personal bests;</li>
-        <li>meals, recipes, calories and protein;</li>
-        <li>your plans and any documents you import;</li>
-        <li>body details you choose to give, such as sex, age, height, weight and goals;</li>
-        <li>your settings.</li>
-      </ul>
-      <p>
-        This stays in the app’s private storage. The Android app has no permission to use the internet. The iPhone app
-        doesn’t connect to it. We can’t see your information.
-      </p>
+      <Section title="Who this covers">
+        <p>
+          NewMe is published by {studio.name}, the app studio of {studio.owner} (“I” and “me” below). This policy covers
+          the NewMe app on iPhone and Android, and its companion app for Wear OS watches.
+        </p>
+      </Section>
 
-      <h2>Health Connect and Apple Health</h2>
-      <p>
-        Connecting is optional. You choose what NewMe may read from Health Connect on Android or Apple Health on
-        iPhone: steps, workouts, sleep, weight and body fat. NewMe shows these readings while the app is open and
-        doesn’t keep a copy of them.
-      </p>
-      <p>
-        NewMe adds your finished workouts to Health Connect or Apple Health only if you turn on{" "}
-        <strong>Share finished workouts</strong>. It adds the workout’s name, times and sets, plus heart rate and
-        calories if they were recorded. Other health apps you have allowed can then read them there.
-      </p>
-      <p>
-        We never use health information for advertising or marketing, never sell it, and never share it with anyone.
-        You can withdraw access at any time in Health Connect or in the Health app.
-      </p>
+      <Section title="What NewMe stores">
+        <p>NewMe stores these on your device so that it can build your plan and show your progress:</p>
+        <List
+          items={[
+            "Your answers when it builds a plan: goal, experience, training days, equipment, and any areas of your body to go easy on.",
+            "Workouts, sets, weights and personal bests.",
+            "Meals, recipes and notes you add, and your calorie and protein targets.",
+            "If you use the calorie helper: sex, age, height, weight, goal weight and activity level.",
+            "Any plan or reference notes you import, which may include health details you wrote in them.",
+            "On Android with the watch app: heart rate and calories recorded during your workouts.",
+            "Your settings.",
+          ]}
+        />
+        <p>All of this is optional, and NewMe uses it only for the features you see in the app.</p>
+      </Section>
 
-      <h2>Watch</h2>
-      <p>
-        If you use NewMe on a Wear OS watch and allow it, the watch records your heart rate and calories during a
-        workout and sends them to your phone. They are kept on the phone with that workout, and are included in backups
-        you make.
-      </p>
+      <Section title="Apple Health and Health Connect">
+        <p>
+          If you connect Apple Health on iPhone or Health Connect on Android, you choose which of these NewMe may read:
+        </p>
+        <List
+          items={[
+            "Steps, to show today’s total.",
+            "Workouts, to show your latest one and to avoid sharing the same session twice.",
+            "Sleep, to show last night and in your weekly review.",
+            "Weight and body fat, to show trends. Weight is also used in your weekly review and to suggest calorie targets.",
+          ]}
+        />
+        <p>
+          NewMe reads these while you use the app and doesn’t keep a copy, with one exception. The calorie helper can
+          fill in your latest weight, and if you save the helper, that number is stored with your other answers.
+        </p>
+        <p>
+          NewMe adds to Apple Health or Health Connect only if you turn on “Share finished workouts”, which is off to
+          begin with. It then adds each finished workout’s name, times, exercises and sets, plus heart rate and calories
+          if they were recorded. Other apps you’ve allowed to read that data can then see it.
+        </p>
+        <p>
+          Health information is used only for these features. It’s never used for advertising or marketing, and I never
+          sell it or pass it to anyone.
+        </p>
+      </Section>
 
-      <h2>When information leaves the app</h2>
-      <ul>
-        <li>
-          <strong>Backups you make.</strong> A backup file holds your NewMe data. It goes where you choose to save it.
-          If you turn on automatic backup, NewMe keeps that file up to date. If you save it with a cloud service such
-          as Google Drive or iCloud Drive, that service’s privacy policy applies.
-        </li>
-        <li>
-          <strong>Videos you share.</strong> A progress video goes only to the app you pick.
-        </li>
-        <li>
-          <strong>Your phone’s own backup.</strong> On Android, NewMe is left out of the phone’s automatic backup. On
-          iPhone, NewMe’s data is part of your iPhone backup if you use one.
-        </li>
-        <li>
-          <strong>Google and Apple.</strong> If you share diagnostics with Google or Apple in your phone’s settings,
-          they may give us crash and performance statistics under their own privacy policies.
-        </li>
-      </ul>
+      <Section title="The watch app">
+        <p>
+          On Android, the watch app can record heart rate and calories while a workout is open, if you allow it. The
+          recording goes from the watch to your phone when they’re close to each other, carried by Google Play services on
+          your devices. It waits on the watch until the phone has it. It isn’t sent to me.
+        </p>
+      </Section>
 
-      <h2>Notifications</h2>
-      <p>If you allow them, NewMe uses notifications to show your workout and rest timer. They are made on your phone.</p>
+      <Section title="When information leaves the app">
+        <List
+          items={[
+            "Backup files. If you export a backup or turn on automatic backup, NewMe saves a file where you choose. It holds everything listed under “What NewMe stores” and isn’t encrypted, so keep it somewhere private. If you pick a cloud folder, that service’s own privacy policy applies.",
+            "iPhone backups. If you back up your iPhone to iCloud or a computer, NewMe’s data is part of that backup, like other apps’ data. On Android, NewMe is left out of the phone’s automatic cloud backup.",
+            "Videos. If you make a time-lapse video, it goes only to the app or place you pick. On Android a copy is also saved in your Downloads folder.",
+            "The lock screen. During a workout, your exercise and rest timer can show on the lock screen. You can turn this off in Settings.",
+          ]}
+        />
+      </Section>
 
-      <h2 id="delete">Keeping and deleting your information</h2>
-      <p>
-        Your information stays on your phone until you delete it. You can delete meals, recipes and plans in the app.
-        Workouts and sets you remove are hidden from your history but stay in the app’s storage, so that you can put
-        them back.
-      </p>
-      <p>To delete everything:</p>
-      <ol>
-        <li>Uninstall NewMe, or clear its storage in Android’s settings.</li>
-        <li>Delete any backup files you saved, and any old iPhone backups that include NewMe.</li>
-        <li>
-          Delete workouts you shared, if you want them gone, in Health Connect or Apple Health. You can also remove
-          them in NewMe before uninstalling.
-        </li>
-      </ol>
-      <p>There is no account to close, and we have nothing to delete on our side.</p>
+      <Section title="What I can see">
+        <p>The app itself sends me nothing. I can receive a little information in other ways:</p>
+        <List
+          items={[
+            "Apple and Google give developers download numbers. If your phone is set to share diagnostics with developers, they may also pass on crash reports.",
+            "If you test NewMe through TestFlight, Apple gives me crash reports, basic details about your device and how you used the test version, and any feedback you send. This can include your name and email address.",
+            "If you email me, I get your address and what you wrote. I use it only to reply and to fix the problem, and I’ll delete it if you ask.",
+          ]}
+        />
+        <p>
+          This web page is hosted by Vercel, which handles basic connection details such as your IP address in order to
+          show it to you.
+        </p>
+      </Section>
 
-      <h2>Security</h2>
-      <p>
-        Your phone’s own protections keep other apps out of NewMe’s private storage. Backup files are not encrypted by
-        NewMe, so save them somewhere you trust.
-      </p>
+      <Section id="delete" title="Keeping and deleting your information">
+        <p>NewMe keeps your information on your device until you delete it. You’re in control of it:</p>
+        <List
+          items={[
+            "Delete meals, recipes, plans and imported notes inside the app.",
+            "Remove a set or workout to take it out of your history and progress. The app keeps a hidden record of it on your device until you delete the app.",
+            "Delete everything by deleting NewMe. On Android you can also clear its storage in the phone’s settings. If you use the watch app, delete it there too.",
+            "Delete backup files and videos yourself, wherever you saved them. Older iPhone backups may still hold NewMe’s data until you delete those.",
+          ]}
+        />
+        <p>
+          You can stop NewMe reading or adding health information at any time in the Apple Health or Health Connect
+          permissions. Turning off “Share finished workouts” leaves the workouts already shared. To take one back, remove
+          that workout in NewMe while it still has permission, or delete it in Apple Health or Health Connect.
+        </p>
+        <p>Because the app sends me nothing, I have no copy of your workouts, meals or health information to delete.</p>
+      </Section>
 
-      <h2>Children</h2>
-      <p>NewMe is meant for people aged 16 and over and is not directed at children.</p>
+      <Section title="Security">
+        <p>
+          NewMe keeps your information in private storage that other apps can’t normally open. Your phone’s passcode and
+          encryption protect it too, so use a screen lock.
+        </p>
+      </Section>
 
-      <h2>If you email us</h2>
-      <p>We use your address and message only to reply and to keep a record of the request. You can ask us to delete them.</p>
+      <Section title="Children">
+        <p>NewMe isn’t meant for children under 13, and I don’t knowingly collect information from them.</p>
+      </Section>
 
-      <h2>Your rights and questions</h2>
-      <p>
-        Depending on where you live, you may have rights to see, correct or delete personal information. Because
-        NewMe’s data is only with you, you can do this on your phone. For anything else, email{" "}
-        <Email subject="NewMe privacy" />.
-      </p>
-
-      <h2>Changes</h2>
-      <p>If this policy changes, we will update this page and the date at the top.</p>
+      <Section title="Changes and contact">
+        <p>
+          If NewMe starts handling information differently, I’ll update this page and the date at the top before the
+          change reaches you.
+        </p>
+        <p>
+          Questions about privacy? Write to{" "}
+          <Email subject="NewMe privacy" />.
+        </p>
+      </Section>
     </StudioPage>
+  );
+}
+
+function Section({ id, title, children }: { id?: string; title: string; children: React.ReactNode }) {
+  return (
+    <section>
+      <h2 id={id}>{title}</h2>
+      {children}
+    </section>
+  );
+}
+
+function List({ items }: { items: string[] }) {
+  return (
+    <ul>
+      {items.map((i) => (
+        <li key={i}>{i}</li>
+      ))}
+    </ul>
   );
 }

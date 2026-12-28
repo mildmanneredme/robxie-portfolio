@@ -4,7 +4,6 @@ export const studio = {
   name: "Mild Mannered Studios",
   owner: "Robert Xie",
   email: "robert.s.xie@gmail.com",
-  policyDate: "26 December 2026",
 };
 
 export type StudioApp = {

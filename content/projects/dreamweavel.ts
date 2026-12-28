@@ -23,6 +23,10 @@ const dreamweavel: Project = {
   summary:
     "Parents enter a child’s name, age and interests, add a custom character if they like, and choose an art style. Dreamweavel writes the story, illustrates every page with consistent characters, and narrates it with read-along highlighting that helps kids learn to read.",
   status: "Live",
+  creatorNote: [
+    "It’s about creating that sense of magic and connection between my son and reading, and the association with the words as they’re highlighted and spoken.",
+    "The ability to bring family members and friends into the story as well really does make it an inclusive and fun experience.",
+  ],
   now: "It’s live. Parents who sign in now land on a home page built around their own books, and the library is quicker to recover when something stalls.",
   facts: [
     { label: "Status", value: "Live" },
@@ -44,15 +48,48 @@ const dreamweavel: Project = {
     poster: "/projects/dreamweavel/feature-poster.webp",
     width: 1280,
     height: 720,
-    note: "Recorded from the app with a sample child and sample books.",
+    note: "Recorded from the app with a sample child. The sample book shows a different art style on each page; a real book keeps one.",
     chapters: [
-      "Open Dreamweavel: picture books starring your child",
-      "Choose who the story is about",
-      "Type an idea, however silly",
-      "Pick an art style",
-      "A book like this one comes back",
-      "It could be a pop-up palace",
-      "Or a day made of clay",
+      {
+        at: 0,
+        title: "Dream it up",
+        shows: [
+          "Dreamweavel: picture books starring your child",
+          "Say who the story is about",
+          "Choose a language, and type any idea",
+          "Pick an art style",
+        ],
+      },
+      {
+        at: 22.9,
+        title: "Read it together",
+        shows: [
+          "Watch the book come together",
+          "Open the cover",
+          "Let it read aloud, word by word",
+          "This sample shows a new style on each page",
+        ],
+      },
+      {
+        at: 51.7,
+        title: "One idea, many looks",
+        shows: [
+          "A space race in 3D",
+          "A pop-up palace",
+          "A day made of clay",
+          "A snow bear in soft pencil",
+        ],
+      },
+      {
+        at: 62.3,
+        title: "How it works",
+        shows: [
+          "Write: AI writes the whole story first, with a picture plan for each page.",
+          "Draw: It draws the hero once, then keeps them looking the same on every page.",
+          "Narrate: A voice reads each page, timed to the words.",
+          "Bind: A credit is only used once every picture is finished.",
+        ],
+      },
     ],
   },
   features: [

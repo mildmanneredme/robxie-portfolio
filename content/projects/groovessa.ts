@@ -8,6 +8,10 @@ const groovessa: Project = {
   summary:
     "An early experiment in letting software mix music by itself. Pick a length and an energy shape, and it plans a set, lines up two decks and blends from one groove to the next. You can step in at any time, then rate each blend.",
   status: "Early experiment",
+  creatorNote: [
+    "Groovessa was something I collaborated on with a colleague who is quite an active DJ.",
+    "We were looking at the idea of developing simple mixing capabilities that enable restaurant owners to curate their playlists in a much more fluid manner.",
+  ],
   now: "A small working lab that’s online to try. It’s here because it’s fun, not because it’s finished.",
   facts: [
     { label: "Status", value: "Early experiment · v0.2" },
@@ -28,13 +32,48 @@ const groovessa: Project = {
     poster: "/projects/groovessa/feature-poster.webp",
     width: 1280,
     height: 720,
-    note: "Recorded from the live prototype. This video has no sound.",
+    note: "Recorded from the prototype. This video has no sound.",
     chapters: [
-      "Open Groovessa: a DJ that plans its own set",
-      "Choose a length and an energy, then start",
-      "It mixes from one deck to the other",
-      "Tell it how the blend felt",
-      "See what’s coming up in the set",
+      {
+        at: 0,
+        title: "Set it up",
+        shows: [
+          "Groovessa: a DJ that plans its own set",
+          "Here’s the whole lab, on one page",
+          "Pick a length and the shape of the night",
+          "Turn the energy up or down",
+        ],
+      },
+      {
+        at: 14.8,
+        title: "Let it play",
+        shows: [
+          "Then press start",
+          "Deck A opens the set",
+          "Deck B comes in, right on the beat",
+        ],
+      },
+      {
+        at: 29.9,
+        title: "Step in",
+        shows: [
+          "Tell it how the blend felt",
+          "Skip ahead, and it finds the next phrase",
+          "See every track it has lined up",
+          "And why each handoff happened when it did",
+          "Or take over the decks yourself",
+        ],
+      },
+      {
+        at: 46.7,
+        title: "How it works",
+        shows: [
+          "Plan: It draws an energy curve, then picks a groove for each part of it.",
+          "Line up: The next groove waits on the other deck, matched to the beat.",
+          "Blend: One deck fades down as the other rises, over a whole phrase.",
+          "Learn: Your ratings stay in the browser, ready to compare.",
+        ],
+      },
     ],
   },
   features: [

@@ -64,6 +64,16 @@ export function FeatureVideo({ video, name }: { video: Video; name: string }) {
     else v.pause();
   };
 
+  const jumpTo = (at: number) => {
+    const v = ref.current;
+    if (!v) return;
+    v.currentTime = at;
+    setTime(at);
+    v.play().catch(() => {});
+  };
+  // A seek can land a hair before the time asked for.
+  const current = video.chapters.findLastIndex((c) => time >= c.at - 0.05);
+
   const fullScreen = () => {
     const v = ref.current as (HTMLVideoElement & { webkitEnterFullscreen?: () => void }) | null;
     if (v?.requestFullscreen) v.requestFullscreen().catch(() => {});
@@ -131,15 +141,37 @@ export function FeatureVideo({ video, name }: { video: Video; name: string }) {
           </button>
         </div>
       </div>
+      <ol aria-label="Video chapters" className="mt-3 grid gap-x-4 sm:grid-cols-2 lg:flex">
+        {video.chapters.map((c, i) => (
+          <li key={c.at} className="lg:flex-1">
+            <button
+              type="button"
+              onClick={() => jumpTo(c.at)}
+              aria-current={i === current ? "true" : undefined}
+              className={`small flex min-h-11 w-full cursor-pointer items-baseline gap-3 border-t py-2.5 text-left transition-colors hover:text-ink ${
+                i === current ? "border-ink text-ink" : "border-line text-ink-2"
+              }`}
+            >
+              <span className="tabular-nums">{clock(c.at)}</span>
+              <span>{c.title}</span>
+            </button>
+          </li>
+        ))}
+      </ol>
       <figcaption className="small mt-4 grid gap-x-16 gap-y-2 text-ink-2 md:grid-cols-2">
         <span className="max-w-xl">{video.note}</span>
         <details className="md:justify-self-end">
           <summary className="cursor-pointer text-ink">What the video shows</summary>
-          <ol className="mt-3 list-decimal space-y-1 pl-5">
-            {video.chapters.map((c) => (
-              <li key={c}>{c}</li>
-            ))}
-          </ol>
+          {video.chapters.map((c) => (
+            <div key={c.at} className="mt-3">
+              <p className="text-ink">{c.title}</p>
+              <ul className="mt-1 space-y-1">
+                {c.shows.map((line) => (
+                  <li key={line}>{line}</li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </details>
       </figcaption>
     </figure>

@@ -10,7 +10,8 @@ for (const route of routes) {
     page.on("pageerror", (e) => errors.push(e.message));
     page.on("console", (m) => m.type() === "error" && errors.push(m.text()));
 
-    await page.goto(route, { waitUntil: "networkidle" });
+    // Not "networkidle": a playing film keeps its download open, so the page may never go idle.
+    await page.goto(route);
     await expect(page.locator("h1")).toBeVisible();
 
     // Load every lazy image, then check none are broken.
