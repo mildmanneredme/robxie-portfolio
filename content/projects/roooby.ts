@@ -30,9 +30,9 @@ const roooby: Project = {
   video: {
     src: "/projects/roooby/feature.mp4",
     poster: "/projects/roooby/feature-poster.webp",
-    width: 1280,
-    height: 720,
-    note: "Drawn on a computer by the device’s own display software. There’s no sound, and the battery and Wi-Fi readings are examples.",
+    width: 2560,
+    height: 1440,
+    note: "The faces are drawn on a computer by the device’s own display code, at a higher resolution than its screen. The phone screens are redrawn from the app. There’s no sound, and the questions, memories and readings are examples.",
     chapters: [
       {
         at: 0,
@@ -42,17 +42,36 @@ const roooby: Project = {
         ],
       },
       {
-        at: 3.8,
+        at: 4.6,
         title: "Have a conversation",
         shows: [
-          "Tap the mic and ask",
+          "Tap and ask",
           "It thinks",
           "It answers out loud",
-          "And reacts to you",
+          "Keep chatting, hands-free",
         ],
       },
       {
-        at: 20.5,
+        at: 26.1,
+        title: "Get things done",
+        shows: [
+          "“Will it rain tonight?”",
+          "“What’s next today?”",
+          "“Ask Claude to plan my trip”",
+        ],
+      },
+      {
+        at: 45.4,
+        title: "It remembers",
+        shows: [
+          "“Remember that Mia loves pottery”",
+          "See what it knows",
+          "Lost it? Cut it off",
+          "Pick its voice",
+        ],
+      },
+      {
+        at: 64.8,
         title: "Look after it",
         shows: [
           "Swipe down to check on it",
@@ -62,20 +81,24 @@ const roooby: Project = {
         ],
       },
       {
-        at: 37,
+        at: 82.6,
         title: "How it works",
         shows: [
           "Pair: An Android app sets up the Wi-Fi over Bluetooth, once.",
           "Listen: Your voice streams to a small online service that guards the keys.",
           "Reply: A live voice model answers, and the sound streams straight back.",
-          "React: The face is drawn on the device, so it moves without waiting.",
+          "Remember: Facts you ask it to keep are there in the next conversation.",
           "Update: New software arrives over Wi-Fi, and only if its signature checks out.",
         ],
       },
     ],
   },
   features: [
-    "Tap to talk, or go hands-free",
+    "Tap to talk, or go hands-free and take your time",
+    "Looks up news, weather and prices, and reads your Google Calendar",
+    "Hands longer jobs to Claude, only after you say yes",
+    "Remembers what you ask it to, with every memory listed in the app",
+    "A choice of 14 voices",
     "A “Hey Roooby” wake phrase that is heard on the device itself (beta)",
     "A face that listens, thinks, talks, smiles and sleeps",
     "Setup over Bluetooth from an Android app",
