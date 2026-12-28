@@ -94,7 +94,7 @@ export default function NewMePrivacy() {
           items={[
             "Backup files. If you export a backup or turn on automatic backup, NewMe saves a file where you choose. It holds everything listed under “What NewMe stores” and isn’t encrypted, so keep it somewhere private. If you pick a cloud folder, that service’s own privacy policy applies.",
             "iPhone backups. If you back up your iPhone to iCloud or a computer, NewMe’s data is part of that backup, like other apps’ data. On Android, NewMe is left out of the phone’s automatic cloud backup.",
-            "Videos. You can save or share a time-lapse video. It goes only to the place or app you pick.",
+            "Videos. If you make a time-lapse video, it goes only to the app or place you pick. On Android a copy is also saved in your Downloads folder.",
             "The lock screen. During a workout, your exercise and rest timer can show on the lock screen. You can turn this off in Settings.",
           ]}
         />
