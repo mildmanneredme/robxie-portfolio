@@ -40,6 +40,7 @@ export const projects: Project[] = [
 export const groups: { id: Group; title: string; blurb: string }[] = [
   { id: "live", title: "Live products", blurb: "Shipped and in people’s hands." },
   { id: "dev", title: "In development", blurb: "Being built right now." },
+  { id: "paused", title: "Paused", blurb: "On hold for now, and still here to explore." },
   { id: "writing", title: "Writing", blurb: "Long-form fiction, built with the same discipline." },
 ];
 

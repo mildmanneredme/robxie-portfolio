@@ -188,8 +188,10 @@ function Section({ title, children }: { title: string; children: React.ReactNode
 }
 
 function Gallery({ items }: { items: Media[] }) {
+  /** One landscape picture gets the full width instead of a single column. */
+  const alone = items.length === 1 && items[0].width > items[0].height;
   return (
-    <div className="columns-1 gap-5 sm:columns-2 lg:columns-3">
+    <div className={alone ? "" : "columns-1 gap-5 sm:columns-2 lg:columns-3"}>
       {items.map((m) => (
         <figure key={m.src} className="panel mb-5 break-inside-avoid p-2.5">
           <Image
@@ -197,7 +199,7 @@ function Gallery({ items }: { items: Media[] }) {
             alt={m.alt}
             width={m.width}
             height={m.height}
-            sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+            sizes={alone ? "(min-width: 1312px) 1228px, 100vw" : "(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"}
             className="w-full rounded-control"
           />
           {m.caption && <figcaption className="small px-2 pb-1 pt-3 text-ink-2">{m.caption}</figcaption>}

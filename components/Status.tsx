@@ -1,6 +1,6 @@
 import type { Project } from "@/content/types";
 
-/** A filled dot is live, a ring is still in progress. */
+/** A filled dot is live, a ring is anything else. */
 export function Status({ project }: { project: Project }) {
   return (
     <span className="small inline-flex shrink-0 items-center gap-2">

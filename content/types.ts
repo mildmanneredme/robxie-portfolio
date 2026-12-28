@@ -35,7 +35,7 @@ export type VideoChapter = {
   shows: string[];
 };
 
-export type Group = "live" | "dev" | "writing";
+export type Group = "live" | "dev" | "paused" | "writing";
 
 export type Project = {
   slug: string;
