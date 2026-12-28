@@ -9,7 +9,7 @@ const roooby: Project = {
     "A small round gadget you can talk to. Tap it or say “Hey Roooby”, ask something, and it answers out loud while its eyes react to the conversation. It has spoken its first replies on the real device, and testing out of the house comes next.",
   status: "In development",
   creatorNote: [
-    "Roooby is still a personal project, and something that’s very close to my heart.",
+    "Roooby is my first foray into designing a physical product from the ground up. It’s still a personal project, and something that’s very close to my heart.",
     "The intention is to build a really personal AI agent with a real personality and real memories, ideally mimicking real emotions and feelings.",
   ],
   now: "It has spoken its first replies on the real device. Next it has to work away from the desk.",
@@ -93,6 +93,16 @@ const roooby: Project = {
     "The simulator draws the same faces as the device, so expressions can be designed in a browser first.",
     "The device only accepts updates that carry a valid signature.",
   ],
+  gallery: [
+    {
+      src: "/projects/roooby/concept.webp",
+      alt: "Roooby as a small round silver gadget with a smiling face on its screen, on a wooden desk beside an earbuds case",
+      width: 2000,
+      height: 1125,
+      caption: "The design for Roooby, next to an earbuds case. This is a concept image made with AI, not a photo.",
+    },
+  ],
+  galleryTitle: "The design",
   next: ["Testing battery life and noisy places", "Wake phrase reliability", "A case that survives a pocket"],
 };
 
