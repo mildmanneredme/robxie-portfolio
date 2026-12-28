@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 /** NewMe's settings, App Store Connect and Play Console link to this address, so it must not move. */
-const CONTACT = "[contact email to be added]";
+const CONTACT = "robert.s.xie@gmail.com";
 const UPDATED = "28 December 2026";
 
 export const metadata: Metadata = {
@@ -149,7 +149,10 @@ export default function NewMePrivacy() {
           If NewMe starts handling information differently, I’ll update this page and the date at the top before the
           change reaches you.
         </p>
-        <p>Questions about privacy? Write to {CONTACT}.</p>
+        <p>
+          Questions about privacy? Write to{" "}
+          <a href={`mailto:${CONTACT}`} className="underline underline-offset-4">{CONTACT}</a>.
+        </p>
       </Section>
     </article>
   );
