@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 import { projects } from "../content/index.ts";
 
-const routes = ["/", ...projects.map((p) => `/projects/${p.slug}`)];
+const routes = ["/", "/studio/newme/privacy", ...projects.map((p) => `/projects/${p.slug}`)];
 
 for (const route of routes) {
   test(`${route} renders cleanly`, async ({ page }) => {
