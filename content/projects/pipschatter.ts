@@ -8,6 +8,9 @@ const pipschatter: Project = {
   summary:
     "Add your holdings, pick a voice and a delivery time. Every trading day PipsChatter researches what moved your stocks and why, writes a script, voices it, and drops a private episode into your podcast app of choice.",
   status: "Live",
+  creatorNote: [
+    "It’s the concept of taking in a huge amount of information and distilling only what matters, in a bite-sized podcast that I can digest every morning.",
+  ],
   now: "It’s live, with free and paid plans. Recent work has gone into accuracy: how holdings are valued, and which sources each episode draws on.",
   facts: [
     { label: "Status", value: "Live · paid tiers" },
@@ -29,14 +32,48 @@ const pipschatter: Project = {
     poster: "/projects/pipschatter/feature-poster.webp",
     width: 1280,
     height: 720,
-    note: "Recorded from the public website.",
+    note: "Recorded from the app with made-up companies, prices and episodes.",
     chapters: [
-      "Open PipsChatter: a daily podcast about your own stocks",
-      "Add the stocks you own",
-      "It finds out why each one moved",
-      "Then turns that into a short episode",
-      "Sent to a private podcast feed",
-      "Ready to play the next morning",
+      {
+        at: 0,
+        title: "Set it up",
+        shows: [
+          "PipsChatter: your portfolio as a daily podcast",
+          "Add the stocks you own",
+          "Choose when the episode arrives",
+        ],
+      },
+      {
+        at: 21.5,
+        title: "Your morning",
+        shows: [
+          "Open the dashboard",
+          "See the news that moved your stocks",
+          "Check every holding",
+          "Open one for the full picture",
+        ],
+      },
+      {
+        at: 48.8,
+        title: "Listen",
+        shows: [
+          "Today’s episode lists what it covers",
+          "Play it here, or in your podcast app",
+          "Ask a follow-up question",
+          "Pick the narrator you like",
+        ],
+      },
+      {
+        at: 73.1,
+        title: "How it works",
+        shows: [
+          "Research: After each market closes, it gathers the news for every stock people hold.",
+          "Score: AI summarises each story and rates how much it matters.",
+          "Write: It picks the stories about your holdings and writes a script for you.",
+          "Speak: A natural voice reads it, and tickers become company names.",
+          "Deliver: It lands in your private podcast feed at the time you chose.",
+        ],
+      },
     ],
   },
   features: [

@@ -16,6 +16,9 @@ const hellosoi: Project = {
   summary:
     "A small studio offer: distinctive, affordable restaurant websites that greet guests in their own language. The site pairs Bangkok street imagery with a background film and a gallery of fully designed concept restaurants, each with its own layout and personality.",
   status: "Live",
+  creatorNote: [
+    "I started Hellosoi purely because I had one or two people who were interested in building a next-gen restaurant site with genuine AI chatbot capabilities on site.",
+  ],
   now: "The site and its concept restaurants are online. It isn’t taking orders yet.",
   facts: [
     { label: "Status", value: "Live · pre-launch" },
@@ -38,15 +41,46 @@ const hellosoi: Project = {
     height: 720,
     note: "Recorded from the site. The restaurants are illustrative concepts.",
     chapters: [
-      "Open HelloSoi: websites for Bangkok’s independent restaurants",
-      "A menu every guest can read",
-      "In Mandarin",
-      "In Hindi",
-      "In Spanish, and more",
-      "A beach bar gets its own look",
-      "So does an ice-cream shop",
-      "And a quiet tea house",
-      "And a supper club",
+      {
+        at: 0,
+        title: "What a restaurant gets",
+        shows: [
+          "HelloSoi: websites for Bangkok’s independent restaurants",
+          "A website that feels like the restaurant",
+          "With menus, booking links and local search",
+          "Made for guests from everywhere",
+        ],
+      },
+      {
+        at: 17.3,
+        title: "A menu for every guest",
+        shows: [
+          "One menu, ready in 16 languages",
+        ],
+      },
+      {
+        at: 27.6,
+        title: "Step inside the concepts",
+        shows: [
+          "Look through the concept restaurants",
+          "A beach bar matches drinks to your mood",
+          "Its menu switches to Thai in place",
+          "Booking goes wherever the owner prefers",
+          "An ice-cream shop gets loud and playful",
+          "A charcoal kitchen stays dark and quiet",
+          "And a taverna feels like a holiday",
+        ],
+      },
+      {
+        at: 61.2,
+        title: "How it’s made",
+        shows: [
+          "Direct: Each concept starts with a written art direction.",
+          "Generate: The photography is made with AI, to a fixed budget.",
+          "Build: Pages are hand-written and simple, so they load quickly.",
+          "Check: A script checks every link and image before it goes online.",
+        ],
+      },
     ],
   },
   features: [

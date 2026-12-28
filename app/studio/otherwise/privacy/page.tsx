@@ -8,7 +8,7 @@ export default function OtherwisePrivacy() {
   return (
     <StudioPage
       title="Otherwise privacy policy"
-      dated
+      updated="26 December 2026"
       intro={
         <p>
           Your Otherwise journal and scores stay on your phone. When you use the AI coach, what you write or say in that
