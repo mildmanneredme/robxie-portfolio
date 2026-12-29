@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 import { projects } from "../content/index.ts";
 
-const routes = ["/", "/studio/newme/privacy", ...projects.map((p) => `/projects/${p.slug}`)];
+const routes = ["/", ...projects.map((p) => `/projects/${p.slug}`)];
 
 for (const route of routes) {
   test(`${route} renders cleanly`, async ({ page }) => {
@@ -36,3 +36,11 @@ test("unknown project is a 404", async ({ page }) => {
   const res = await page.goto("/projects/nope");
   expect(res?.status()).toBe(404);
 });
+
+for (const path of ["", "/support", "/newme/privacy", "/otherwise/privacy", "/otherwise/delete-account"]) {
+  test(`/studio${path} goes to the studio's own site`, async ({ request }) => {
+    const res = await request.get(`/studio${path}`, { maxRedirects: 0 });
+    expect(res.status()).toBe(307);
+    expect(new URL(res.headers().location).pathname).toBe(path || "/");
+  });
+}
